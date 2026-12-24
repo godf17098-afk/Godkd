@@ -1,0 +1,758 @@
+{
+  "schema": "generate2dsprite.pixelfx.v1",
+  "tool": {
+    "name": "fx_pixelfx",
+    "version": "1.0.0"
+  },
+  "artSource": "code-drawn by pixelfx (third-party code-driven pixel-art effects, MIT)",
+  "pixelfx": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "remote": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "dirty": false,
+    "version": "0.3.1",
+    "license": "MIT",
+    "copyright": [
+      "Copyright (c) 2026 Patch",
+      "Copyright (c) 2026 Hugo Duprez"
+    ]
+  },
+  "credits": "CREDITS.txt (pixelfx LICENSE and NOTICE.md; ship it with the frames)",
+  "effect": {
+    "id": "holy/sunburst",
+    "name": "Sunburst",
+    "loop": true,
+    "fps": 30.0,
+    "frames": 120,
+    "frameSize": [
+      128,
+      128
+    ],
+    "pivot": [
+      64,
+      64
+    ],
+    "act": null
+  },
+  "options": {
+    "palette": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ]
+  },
+  "seed": null,
+  "actor": false,
+  "recolour": {
+    "ramp": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ],
+    "snap": {
+      "path": "../../styles/finegrain/palette.json",
+      "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+      "bytes": 503,
+      "colors": 22
+    }
+  },
+  "alpha": "binary",
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "pivot": [
+      64,
+      64
+    ],
+    "note": "pivot is the effect's origin in frame px (pixelfx meta.origin): place it on the caster's hand, the target or the floor point the effect is drawn around"
+  },
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "fx_pixelfx v1: pixelfx tools/render.mjs --sheet --no-actor --bg none (the effect alone on transparency), sliced by its Aseprite JSON, optional binary alpha and nearest-colour snap (luminance-weighted RGB), re-packed",
+    "notProven": [
+      "That the effect reads at the game's scale and against its backgrounds (look at preview.gif and in the game).",
+      "Timing against the character's action (pivot and hit frames are the effect's own; place it in the game).",
+      "That the license notice reaches the player-facing credits: CREDITS.txt must ship with the frames."
+    ],
+    "checks": [
+      {
+        "id": "frames",
+        "status": "pass",
+        "value": 120,
+        "threshold": 120
+      },
+      {
+        "id": "not-empty",
+        "status": "pass",
+        "value": 1219,
+        "threshold": 1
+      },
+      {
+        "id": "edge-contact",
+        "status": "pass",
+        "value": [],
+        "threshold": [],
+        "note": "frames with visible pixels on the canvas border (a cut glow shows as a box)"
+      },
+      {
+        "id": "colours",
+        "status": "skipped",
+        "value": 10,
+        "threshold": null,
+        "note": "distinct colours over every frame (a measurement, not a gate)"
+      },
+      {
+        "id": "alpha-levels",
+        "status": "skipped",
+        "value": 2,
+        "threshold": null,
+        "note": "2 = binary alpha (the default); more = --alpha keep: soft, near-black glow edges"
+      },
+      {
+        "id": "palette-fit",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../styles/finegrain/palette.json",
+        "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+        "bytes": 503
+      }
+    ],
+    "outputs": [
+      {
+        "path": "frames/sunburst_000.png",
+        "sha256": "012e91e24b383a6be60dee9f434fbf8307a2e90e3dd08ef58ecbc198be8c38bc",
+        "bytes": 1612
+      },
+      {
+        "path": "frames/sunburst_001.png",
+        "sha256": "6081332ff866a8638bb330ac99c82856355479d736edc3fda22cc82549b75cb4",
+        "bytes": 1558
+      },
+      {
+        "path": "frames/sunburst_002.png",
+        "sha256": "363466b06b15f4f3805e98053691fac99441703231540bda38b3d051ba2ae520",
+        "bytes": 1617
+      },
+      {
+        "path": "frames/sunburst_003.png",
+        "sha256": "6290ffcefccbc203006c041c5f4ce924d01d987090662a14ce61046c9b1f15f6",
+        "bytes": 1653
+      },
+      {
+        "path": "frames/sunburst_004.png",
+        "sha256": "c9987eae7685700c92d6dfce61805c354fccc5cd98aabdd0dcfb8008b0c13a4b",
+        "bytes": 1599
+      },
+      {
+        "path": "frames/sunburst_005.png",
+        "sha256": "6147aaffb4aa1f4074b279bd1084153739e9b9f0dbcc96149dadb1e74efb589f",
+        "bytes": 1526
+      },
+      {
+        "path": "frames/sunburst_006.png",
+        "sha256": "4d673031d5aca303847462e3fecc51e0a82cbb00189905bc664725ccedb04569",
+        "bytes": 1496
+      },
+      {
+        "path": "frames/sunburst_007.png",
+        "sha256": "8af75b5c79cbbf9e5dcc26dc3a9ade6a92ea9816421e00b2405c72e6f09928ac",
+        "bytes": 1584
+      },
+      {
+        "path": "frames/sunburst_008.png",
+        "sha256": "950d6c49483114720dc4257e1a8103f53da9cd30f91daa84d574876c3930cc39",
+        "bytes": 1643
+      },
+      {
+        "path": "frames/sunburst_009.png",
+        "sha256": "94d3a39b1dd0c220593f674d40429990a4354d892ce7e66e75afa472e0a95959",
+        "bytes": 1613
+      },
+      {
+        "path": "frames/sunburst_010.png",
+        "sha256": "3f15c1dec0f7e4a5e1c4652617559625b50a57581bfc28540f43d52256faa114",
+        "bytes": 1628
+      },
+      {
+        "path": "frames/sunburst_011.png",
+        "sha256": "343b588c5fdaba248016ee77f4701ead57a7fb766e625de231585be922cc042f",
+        "bytes": 1597
+      },
+      {
+        "path": "frames/sunburst_012.png",
+        "sha256": "3d1bf7447760afddfcbb0488a0ac060736127ae66dcb83645166bb35ab7ce99b",
+        "bytes": 1630
+      },
+      {
+        "path": "frames/sunburst_013.png",
+        "sha256": "201b3e1c91d404114c918e06b5d0fd701b5394b94924bef7766c7d7a1f4c11ae",
+        "bytes": 1618
+      },
+      {
+        "path": "frames/sunburst_014.png",
+        "sha256": "bb90551d6764777860c8c93abda966381af6fbbd231f15cde858c194448b35f0",
+        "bytes": 1627
+      },
+      {
+        "path": "frames/sunburst_015.png",
+        "sha256": "f49bd5db62556806d25f4c7f7c57d8e0c7fc0e5f6a49f60c9ff2d2ac991e09e3",
+        "bytes": 1642
+      },
+      {
+        "path": "frames/sunburst_016.png",
+        "sha256": "227071f4737e87bc804b7817590d2ff9b0fb9c51cfce814c3d1b35616412beba",
+        "bytes": 1650
+      },
+      {
+        "path": "frames/sunburst_017.png",
+        "sha256": "df47d503199656e4ceb8d1fa17852e0b1a60a29b55d9039b574d065c94448778",
+        "bytes": 1688
+      },
+      {
+        "path": "frames/sunburst_018.png",
+        "sha256": "70ed029230c40894cc7cf28765ec8eb69219061ca43a5d2be9a75abe96d5eba9",
+        "bytes": 1564
+      },
+      {
+        "path": "frames/sunburst_019.png",
+        "sha256": "60c9920275a132d1b075863943088ea8b792a34969fb75dc20dd91769ab2e71e",
+        "bytes": 1643
+      },
+      {
+        "path": "frames/sunburst_020.png",
+        "sha256": "8c34fbf47eef7b72f020e7f5fd155d438bd195e2d36aa10a1c91c1d3b31635b5",
+        "bytes": 1650
+      },
+      {
+        "path": "frames/sunburst_021.png",
+        "sha256": "1a24d91d9f11573b14a2801d6f5715bac354347d9aae880d23995841b8f6624d",
+        "bytes": 1624
+      },
+      {
+        "path": "frames/sunburst_022.png",
+        "sha256": "f4a3c622aad1c1b08ece6714ede57a8b6cfda32750777065c2615591111ef6dd",
+        "bytes": 1634
+      },
+      {
+        "path": "frames/sunburst_023.png",
+        "sha256": "63193e75bab9c413fe81422a535e224d8d88d8f9d64db723ef6ef13f72709750",
+        "bytes": 1571
+      },
+      {
+        "path": "frames/sunburst_024.png",
+        "sha256": "61117f59d9daf3e9017240d1a05dc146037d3fbcba7dfc82a5f50f2af6a0799b",
+        "bytes": 1632
+      },
+      {
+        "path": "frames/sunburst_025.png",
+        "sha256": "3e879b55d48bdabe13fa5d90fe5464e7a9f1f1c43631730d4abfb1d9c62402f0",
+        "bytes": 1636
+      },
+      {
+        "path": "frames/sunburst_026.png",
+        "sha256": "b8e577f950c237a3424088613482b6f94558664f4f183fc16daa9f840d9220b2",
+        "bytes": 1707
+      },
+      {
+        "path": "frames/sunburst_027.png",
+        "sha256": "ebae4c1328f935d76efcbd1e488f2dbb59b43f1c59e405dfe8871f03bbf3b193",
+        "bytes": 1646
+      },
+      {
+        "path": "frames/sunburst_028.png",
+        "sha256": "5a8281af00cbb811bee66cb603c1b8ccbb5866673cb15076441eb48e2a6972b3",
+        "bytes": 1711
+      },
+      {
+        "path": "frames/sunburst_029.png",
+        "sha256": "3488bf4de1a6b081b5fad93bb5b0f6d849e327a14a6827b6adcac4b51e17697e",
+        "bytes": 1624
+      },
+      {
+        "path": "frames/sunburst_030.png",
+        "sha256": "f6524c0effc2c65620310bcf5d40298e6e0855c6aa94ca563865742c89aed811",
+        "bytes": 1655
+      },
+      {
+        "path": "frames/sunburst_031.png",
+        "sha256": "50da4f4a9bc3760cfd08de8ffe26a913992508172fbb563f3f6d9db8241cfdac",
+        "bytes": 1632
+      },
+      {
+        "path": "frames/sunburst_032.png",
+        "sha256": "26a315cc67a88750d9d3b73afd7c3d4d4b1d250c51209603e1d7dca1c548bc8e",
+        "bytes": 1748
+      },
+      {
+        "path": "frames/sunburst_033.png",
+        "sha256": "232a84da54971fcdbe20fc17cd2d10c6f36e9fe3207037be3202c0421d28ed9e",
+        "bytes": 1715
+      },
+      {
+        "path": "frames/sunburst_034.png",
+        "sha256": "995e4f2f4e6081bb677f76d47521437fd2e016bdc7693035bed3aecec52be863",
+        "bytes": 1718
+      },
+      {
+        "path": "frames/sunburst_035.png",
+        "sha256": "b19026ea1b3587b7d133de052727db5cf0eb7a99609e127e4991b68405f56ab8",
+        "bytes": 1714
+      },
+      {
+        "path": "frames/sunburst_036.png",
+        "sha256": "9ea8f219291f41cf6c370a0aeff881bdeaa2a02b897e787fa34ecb6015f963eb",
+        "bytes": 1745
+      },
+      {
+        "path": "frames/sunburst_037.png",
+        "sha256": "ed542c81008bbaa44076e38b7cbe101856dca5b1003402cbd653e9eb750710b1",
+        "bytes": 1759
+      },
+      {
+        "path": "frames/sunburst_038.png",
+        "sha256": "47c77888d564014effd5a28d08fcb559988488d5b215c1f801eb0feb83043634",
+        "bytes": 1706
+      },
+      {
+        "path": "frames/sunburst_039.png",
+        "sha256": "c11cc0c0d9eb4751d175cc26d6ae7956d728c39fe5d649f482a41d5494dd9fbc",
+        "bytes": 1690
+      },
+      {
+        "path": "frames/sunburst_040.png",
+        "sha256": "b20cca09da8114116fdbb2450498965cf3bebeee69486a6396a70b021efbf4ba",
+        "bytes": 1800
+      },
+      {
+        "path": "frames/sunburst_041.png",
+        "sha256": "50219f842f671985cdf9a6524b755b53d9c4bea876f793c2ffb03685cf9023f2",
+        "bytes": 1742
+      },
+      {
+        "path": "frames/sunburst_042.png",
+        "sha256": "d0d3f78f14757ce1e6fc7e5857fe6b9f0b15da42d8c74a6144c03d4f647a5a1d",
+        "bytes": 1752
+      },
+      {
+        "path": "frames/sunburst_043.png",
+        "sha256": "b7270659191467b5737d0473fd40b9043ebed8dd82af4644124c8353cdb54a0c",
+        "bytes": 1699
+      },
+      {
+        "path": "frames/sunburst_044.png",
+        "sha256": "d9a15acd8ba4a16e5fe8727a4e8bf351717a684c1d01a951dda9c9f3d0c9d899",
+        "bytes": 1748
+      },
+      {
+        "path": "frames/sunburst_045.png",
+        "sha256": "fa13bd99a2664e821e29bd01ee9f192506aa707673d1ef9b9f507415aff84faa",
+        "bytes": 1758
+      },
+      {
+        "path": "frames/sunburst_046.png",
+        "sha256": "db5d345441ecc89036e946c2df16483ac039f018fca1a9e2f4691cb1d42643cf",
+        "bytes": 1761
+      },
+      {
+        "path": "frames/sunburst_047.png",
+        "sha256": "62313168497c15ba074218e1cd1a11756b3b0be1741f493782d2bc2e1613cd65",
+        "bytes": 1759
+      },
+      {
+        "path": "frames/sunburst_048.png",
+        "sha256": "f228675e4facfca689452b586a8de11f05600056182b83147e6f637c54320160",
+        "bytes": 1762
+      },
+      {
+        "path": "frames/sunburst_049.png",
+        "sha256": "81ecb2a4a1681dfef4531e4e0f0b6802c4cc3f8ca9d90a081b0f064f56beeccb",
+        "bytes": 1711
+      },
+      {
+        "path": "frames/sunburst_050.png",
+        "sha256": "af94063b5b3f0fa38223825f5263280fa3481a4f6f9c7d32082d57ca2bd1ddba",
+        "bytes": 1679
+      },
+      {
+        "path": "frames/sunburst_051.png",
+        "sha256": "dc21380bcea6314ffb3c1a92856e3f547c28ac33ef723dd5be61ef8539b5a148",
+        "bytes": 1727
+      },
+      {
+        "path": "frames/sunburst_052.png",
+        "sha256": "d67f28e286e88c2375ba8430a6a7ecb7cf85a42c2281eb3be7f67a8421bd032a",
+        "bytes": 1727
+      },
+      {
+        "path": "frames/sunburst_053.png",
+        "sha256": "661b0bc2e78b23dbc6a7af470034a9de8b0477e3ed35bc3b4d7a519b54068e01",
+        "bytes": 1682
+      },
+      {
+        "path": "frames/sunburst_054.png",
+        "sha256": "bff634d0c2c86053ca7d34453c1382d29305b0d471edc02d61884e34e22dd70b",
+        "bytes": 1742
+      },
+      {
+        "path": "frames/sunburst_055.png",
+        "sha256": "341071aa47d8161554a4f754723623a87723f1e6eead4c7467fc18f1e1350b53",
+        "bytes": 1675
+      },
+      {
+        "path": "frames/sunburst_056.png",
+        "sha256": "29edc3e609e9d11d59c8423701155b817677c2544958aaba941d988d9e5b7297",
+        "bytes": 1665
+      },
+      {
+        "path": "frames/sunburst_057.png",
+        "sha256": "cea067080301a3274ec3a3bf5c43c6528b8b09367872db584ab770716fe605de",
+        "bytes": 1677
+      },
+      {
+        "path": "frames/sunburst_058.png",
+        "sha256": "9a032d69c718a047580eb649a70cfb8bfea8a96b00569c68aec65e74f44c6f92",
+        "bytes": 1672
+      },
+      {
+        "path": "frames/sunburst_059.png",
+        "sha256": "ca8cbf7134e45b5b14b5f16df0620b1c27b40ef1cc02b565d217eaa0d2cdaa9b",
+        "bytes": 1666
+      },
+      {
+        "path": "frames/sunburst_060.png",
+        "sha256": "0084bfaeab915591b7fb4f9b255805838e0ec1187d117ae1f1136971ae3f297f",
+        "bytes": 1660
+      },
+      {
+        "path": "frames/sunburst_061.png",
+        "sha256": "2718031d748312c540962e167635bcadf9c11d12964f97754faff347ee6b48c9",
+        "bytes": 1655
+      },
+      {
+        "path": "frames/sunburst_062.png",
+        "sha256": "905a7099df9e7ba6c75fd78eb5afaf81de429934b5c4da748756f14c8f36d696",
+        "bytes": 1606
+      },
+      {
+        "path": "frames/sunburst_063.png",
+        "sha256": "343d4a4c6b641525933b3688bfa717ec0da8f0fefa488a221214a8eda6036f7f",
+        "bytes": 1594
+      },
+      {
+        "path": "frames/sunburst_064.png",
+        "sha256": "698424f6b54c058ae177e140e91be26895101cdf05b9596959af48d1963069b6",
+        "bytes": 1651
+      },
+      {
+        "path": "frames/sunburst_065.png",
+        "sha256": "2d4b21d2f568748eb9198e704ca4a93e3e03b905d8286bc60f96cf9be8f88737",
+        "bytes": 1627
+      },
+      {
+        "path": "frames/sunburst_066.png",
+        "sha256": "ab0badad95031f7e0587bbbf53e4519da698e82c4fe48d48d7f4ceceaad8a541",
+        "bytes": 1660
+      },
+      {
+        "path": "frames/sunburst_067.png",
+        "sha256": "7db1353fa0327279a0ff9720f2aec50dbe78554a3dd1808a7fd69e10bcd703e6",
+        "bytes": 1628
+      },
+      {
+        "path": "frames/sunburst_068.png",
+        "sha256": "6dd1226acb85d2cb77c7e5c2b1ec94fa41e8164f7ebd72ea31354879c23bce61",
+        "bytes": 1605
+      },
+      {
+        "path": "frames/sunburst_069.png",
+        "sha256": "f57928bc67cfc1fa17d60ead1318c8f1d099f2921feb5bcd2724e1f290e494a2",
+        "bytes": 1569
+      },
+      {
+        "path": "frames/sunburst_070.png",
+        "sha256": "83413aeb36b2325b085eff43fed81d206bc81e4bfaa323c3ce6afa09c8bd5c3b",
+        "bytes": 1590
+      },
+      {
+        "path": "frames/sunburst_071.png",
+        "sha256": "c198ece01de9c97ef336faaa6e6d8c10a6106004cf0b4bee1bc733c693d8f4a7",
+        "bytes": 1706
+      },
+      {
+        "path": "frames/sunburst_072.png",
+        "sha256": "d957f7c69f076d6d883ee985d75e8549d807edafa27ed17a8b68b02ed5da85cd",
+        "bytes": 1669
+      },
+      {
+        "path": "frames/sunburst_073.png",
+        "sha256": "608f8bbc6a39be24525dca8599f8b7faf73493ea76614fdd1f5cb5672a73fa94",
+        "bytes": 1680
+      },
+      {
+        "path": "frames/sunburst_074.png",
+        "sha256": "eff09134cb731363ba00ac450b78b3d338f53e855ac39caeaf0baa78b96a7c74",
+        "bytes": 1621
+      },
+      {
+        "path": "frames/sunburst_075.png",
+        "sha256": "1ff3e7a0d844930239fee64b278078b3487cf15a06dda0ee13a1e279bc5a81b7",
+        "bytes": 1617
+      },
+      {
+        "path": "frames/sunburst_076.png",
+        "sha256": "01369e2ce14bdb95fc9e14bb6712c62467c8c59b8274f26df53e92c27897461c",
+        "bytes": 1722
+      },
+      {
+        "path": "frames/sunburst_077.png",
+        "sha256": "b27a859ad9b264f4ec22e1080e928d092e259095d89010413ea65acad93e5d87",
+        "bytes": 1644
+      },
+      {
+        "path": "frames/sunburst_078.png",
+        "sha256": "a7280c744216232ae030c8927daee8ec2a0e670b95666a6bbd1ed3f7d8d5fb4c",
+        "bytes": 1702
+      },
+      {
+        "path": "frames/sunburst_079.png",
+        "sha256": "fcd975f69e9663c68f18d785078079156966f172ddce9f343bd56bfff937bdde",
+        "bytes": 1673
+      },
+      {
+        "path": "frames/sunburst_080.png",
+        "sha256": "22a21b181e0a0319506c32d85d3770cb82c9bc8b8f7d0f1e0e60a45e86262696",
+        "bytes": 1682
+      },
+      {
+        "path": "frames/sunburst_081.png",
+        "sha256": "85bed0701e54bf5c0d1b5f17c5c3be4880cefad9e1f63493935398925073963c",
+        "bytes": 1692
+      },
+      {
+        "path": "frames/sunburst_082.png",
+        "sha256": "d75f71ef4383770effb6e9c92dcbcbe8438d6f352e4b731849641d6602d247ca",
+        "bytes": 1662
+      },
+      {
+        "path": "frames/sunburst_083.png",
+        "sha256": "b12c37091f0d5fa5ac2ca908da56ddf1d1b99b4ecf0073c570d623b7ddacce91",
+        "bytes": 1716
+      },
+      {
+        "path": "frames/sunburst_084.png",
+        "sha256": "49d7c44eda76cd983e7891c466aa0716710b9c11fc869ab3cf270266be8a7c89",
+        "bytes": 1684
+      },
+      {
+        "path": "frames/sunburst_085.png",
+        "sha256": "070a8c6f4d99f754b5d22a2b08c8330fa223df2df1d6c6c8b71a83d66f4bb6e7",
+        "bytes": 1725
+      },
+      {
+        "path": "frames/sunburst_086.png",
+        "sha256": "90e64648be4c8b60012dcb3d7b2671aa5407fc9acde8c38746358504f89e4985",
+        "bytes": 1696
+      },
+      {
+        "path": "frames/sunburst_087.png",
+        "sha256": "36808fb8af4c127ce36a09510e5c1e5d362b251060518df79390354d7e8b4bbf",
+        "bytes": 1645
+      },
+      {
+        "path": "frames/sunburst_088.png",
+        "sha256": "97ff4bf72c786c504a6ec31f6171416d8500ce306e342c32c6d1423f48c8af06",
+        "bytes": 1660
+      },
+      {
+        "path": "frames/sunburst_089.png",
+        "sha256": "bf040a73f7ec5e2997d125170d460798e2311aea50e71acf04a6b34edeb52809",
+        "bytes": 1709
+      },
+      {
+        "path": "frames/sunburst_090.png",
+        "sha256": "0eb07f838bc5e7d89d9c335bcc07cffa2f646bc7db255e154267307530239679",
+        "bytes": 1696
+      },
+      {
+        "path": "frames/sunburst_091.png",
+        "sha256": "130976f942e29eea7a19f00e0c355dbf9bd62c6b141021d23e2ec4f332e99aeb",
+        "bytes": 1701
+      },
+      {
+        "path": "frames/sunburst_092.png",
+        "sha256": "c2ec0d7a92c5325e098097aa834ebb1c00a31c8422c49aaa4635e3b7c9aabcaa",
+        "bytes": 1671
+      },
+      {
+        "path": "frames/sunburst_093.png",
+        "sha256": "875e050f4909bc341ec54e9453f8b4b484cf3df138fad0bf68511e460f8a2137",
+        "bytes": 1674
+      },
+      {
+        "path": "frames/sunburst_094.png",
+        "sha256": "1f1851e8b4c48f282441c284d109d27b42f946781ab61c6168696431c992ed99",
+        "bytes": 1679
+      },
+      {
+        "path": "frames/sunburst_095.png",
+        "sha256": "fa5f38a25f64117700a09d92c857159987df5c19aaa111fb15bedd7d7f0d00b4",
+        "bytes": 1712
+      },
+      {
+        "path": "frames/sunburst_096.png",
+        "sha256": "a874d0ccaf86ab3c671a0cc07ca09a752cddbc5c50009236cbf3fca5e28ae607",
+        "bytes": 1709
+      },
+      {
+        "path": "frames/sunburst_097.png",
+        "sha256": "4628531803466d9a48f4f498c5ce35499f4b9c5553354bb322b8a5b166de93f2",
+        "bytes": 1793
+      },
+      {
+        "path": "frames/sunburst_098.png",
+        "sha256": "08766415f6a747a895f5c057946ea13d613fa386733920c1da7b3730f5eab3fd",
+        "bytes": 1781
+      },
+      {
+        "path": "frames/sunburst_099.png",
+        "sha256": "d9ca6131d28316189e2bd87a3700a589fc8caacd7cff8eb97098c24590713ed4",
+        "bytes": 1756
+      },
+      {
+        "path": "frames/sunburst_100.png",
+        "sha256": "3744f78fb8ef423b289b3a6717efd93764a64a637fa7a25629064f4656ca5f3f",
+        "bytes": 1747
+      },
+      {
+        "path": "frames/sunburst_101.png",
+        "sha256": "29f191e79b5c2cd92bf0a21bacba2f77c2de5510b6d349d4267d815343b9e119",
+        "bytes": 1767
+      },
+      {
+        "path": "frames/sunburst_102.png",
+        "sha256": "bc1ff26dcc5730d6539848d41c11dd0ee83580160da796abd8a3c9de291fcdc7",
+        "bytes": 1806
+      },
+      {
+        "path": "frames/sunburst_103.png",
+        "sha256": "5a796f4058ba45687a27de33ca268f4a91f0c227f57e9ccb1fefd8afcd7f1e32",
+        "bytes": 1768
+      },
+      {
+        "path": "frames/sunburst_104.png",
+        "sha256": "8529fba5df177e0691f90418e7af26923a63f67b6802c2e41ae790d43333a971",
+        "bytes": 1735
+      },
+      {
+        "path": "frames/sunburst_105.png",
+        "sha256": "5782017a2133aee7bc4d586261dcff9a7fc3b5ac4e2a51f433d6e2bacf6d7428",
+        "bytes": 1745
+      },
+      {
+        "path": "frames/sunburst_106.png",
+        "sha256": "44dbfa25533218f5309ad4331aacd7679a142ab788429f45f5357ff6de775ea9",
+        "bytes": 1749
+      },
+      {
+        "path": "frames/sunburst_107.png",
+        "sha256": "4e219e109538a11f8858d8c1cd2d317f974242611a282e03ed6c3c36c81aae35",
+        "bytes": 1800
+      },
+      {
+        "path": "frames/sunburst_108.png",
+        "sha256": "db6d4afc925563c24cbd2abbde7a11f8d49aa6ad0fa137517010b2eeb6214ed9",
+        "bytes": 1757
+      },
+      {
+        "path": "frames/sunburst_109.png",
+        "sha256": "2ab8cee0c8f360a17891248157d8919126fbad2cfe2e18c42c76f70dc57906ee",
+        "bytes": 1733
+      },
+      {
+        "path": "frames/sunburst_110.png",
+        "sha256": "b96ede10f537dde59d4ccd563c09a45237599fb2d7c095404593e139e7328f2b",
+        "bytes": 1694
+      },
+      {
+        "path": "frames/sunburst_111.png",
+        "sha256": "bcabc37c9da67c60c9cefe0a7494260e436fc97b10dfca697261c6a67149898a",
+        "bytes": 1771
+      },
+      {
+        "path": "frames/sunburst_112.png",
+        "sha256": "561b7332e0b5332122a0e9b751d03188176e7922f7ee7a936459a773973a69d0",
+        "bytes": 1702
+      },
+      {
+        "path": "frames/sunburst_113.png",
+        "sha256": "65cde01627f510751d04f0e85fef395514893691dfa8888e659c21039536a521",
+        "bytes": 1659
+      },
+      {
+        "path": "frames/sunburst_114.png",
+        "sha256": "d7bd0fa9b030b45ed4da047e03266e112e76e81604ddd288a0388819b5bc7d99",
+        "bytes": 1589
+      },
+      {
+        "path": "frames/sunburst_115.png",
+        "sha256": "b61a40c60c7f29de9a95f508a0658c1d7a902d34a97f7a148c5f36ce4dc80b9d",
+        "bytes": 1678
+      },
+      {
+        "path": "frames/sunburst_116.png",
+        "sha256": "d0881a5d581b232db8164e2aa9a8e561c242a69c34e488035928916666464302",
+        "bytes": 1669
+      },
+      {
+        "path": "frames/sunburst_117.png",
+        "sha256": "04d60d03548b72eb5f86979dfca257d9a7217d08d5ced8461a1a824720996ae1",
+        "bytes": 1665
+      },
+      {
+        "path": "frames/sunburst_118.png",
+        "sha256": "398bf5e7ffea6f82db95d4f612b96063d9af73715ca933f3da044bb03ece32f1",
+        "bytes": 1623
+      },
+      {
+        "path": "frames/sunburst_119.png",
+        "sha256": "92bff8f36fbe2ee9c7a5322a2c82a4a45a7ee6988367ba9c91ddd5bd317f94f1",
+        "bytes": 1563
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "30045dd94ef76f0a310a4aa41ced25f995b107bcb0e691bcc96b09bb96b5f4f8",
+        "bytes": 116501
+      },
+      {
+        "path": "sheet.json",
+        "sha256": "e194a7dad202bdb123b87e140d1bbfe6c0cdf2db54702dc19f909cd4ea12e07d",
+        "bytes": 46539
+      },
+      {
+        "path": "preview.gif",
+        "sha256": "13048d5634d5939836c3f1fdb0c336fe9a95a97a74bb2b8677b1c0eab39a682f",
+        "bytes": 341003
+      },
+      {
+        "path": "CREDITS.txt",
+        "sha256": "0b940166c18a1d66e992c1cb8d2f82bbe45426caf8bf6a1d403bff3cf4082c68",
+        "bytes": 2282
+      }
+    ],
+    "tool": {
+      "name": "fx_pixelfx",
+      "version": "1.0.0"
+    }
+  }
+}

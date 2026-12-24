@@ -1,0 +1,132 @@
+{
+  "schema": "codeart2d.layout_spec.v1",
+  "map_id": "desert-water-market",
+  "size": [32, 24],
+  "tile_size": 16,
+  "seed": 12,
+  "materials": {
+    "clay": {"color": "#e8d3a8"},
+    "plaza": {"color": "#dec89c"},
+    "tile": {"color": "#d98d5c"},
+    "shade": {"color": "#b69268"},
+    "water": {"color": "#4f9fb8", "walkable": false}
+  },
+  "base": "clay",
+  "terrain": [
+    {"id": "court", "shape": "ellipse", "material": "plaza", "center": [16, 12], "radius": [13, 9]},
+    {"id": "west-road", "shape": "road", "material": "plaza", "width": 2, "points": [[-1, 12], [7, 12]]},
+    {"id": "east-road", "shape": "road", "material": "plaza", "width": 2, "points": [[25, 12], [33, 12]]},
+    {"id": "north-road", "shape": "road", "material": "plaza", "width": 2, "points": [[16, -1], [16, 5]]},
+    {"id": "south-road", "shape": "road", "material": "plaza", "width": 2, "points": [[16, 19], [16, 25]]},
+    {"id": "kiln-ring", "shape": "rect", "material": "tile", "box": [12, 8, 20, 16]},
+    {"id": "cistern", "shape": "rect", "material": "water", "box": [13, 9, 19, 15]}
+  ],
+  "actor": {"radius": 5, "ySquash": 1.0},
+  "props": {
+    "canopy_a": {
+      "image": "art/props/canopy_a.png", "anchor_px": [32, 38],
+      "occlusion": "tall", "solid": true,
+      "footprint": {"shape": "rect", "width": 40, "depth": 8, "offset": [0, -8]},
+      "interactions": [{"name": "stall", "offset": [0, 10], "reach": 16}]
+    },
+    "canopy_b": {
+      "image": "art/props/canopy_b.png", "anchor_px": [32, 38],
+      "occlusion": "tall", "solid": true,
+      "footprint": {"shape": "rect", "width": 40, "depth": 8, "offset": [0, -8]},
+      "interactions": [{"name": "stall", "offset": [0, 10], "reach": 16}]
+    },
+    "loft": {
+      "image": "art/props/loft.png", "anchor_px": [18, 48],
+      "occlusion": "tall", "solid": true,
+      "footprint": {"shape": "rect", "width": 18, "depth": 10, "offset": [0, -7]},
+      "interactions": [{"name": "loft", "offset": [0, 10], "reach": 18}]
+    },
+    "claim_post": {
+      "image": "art/props/claim_post.png", "anchor_px": [9, 22],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 7, "depth": 5, "offset": [0, -3]},
+      "interactions": [{"name": "ledger", "offset": [0, 8], "reach": 16}]
+    },
+    "jar": {
+      "image": "art/props/jar.png", "anchor_px": [8, 18],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 8, "depth": 5, "offset": [0, -3]}
+    },
+    "basket": {
+      "image": "art/props/basket.png", "anchor_px": [9, 15],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 10, "depth": 5, "offset": [0, -3]}
+    },
+    "palm": {
+      "image": "art/props/palm.png", "anchor_px": [11, 46],
+      "occlusion": "tall", "solid": true,
+      "footprint": {"shape": "rect", "width": 4, "depth": 4, "offset": [0, -2]}
+    },
+    "rug": {
+      "image": "art/props/rug.png", "anchor_px": [18, 12],
+      "occlusion": "low", "solid": false,
+      "footprint": {"shape": "none"}
+    },
+    "merchant_blue": {
+      "image": "art/props/merchant_blue.png", "anchor_px": [13, 34],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 10, "depth": 6, "offset": [0, -3]},
+      "interactions": [{"name": "merchant", "offset": [0, 8], "reach": 18}]
+    },
+    "merchant_red": {
+      "image": "art/props/merchant_red.png", "anchor_px": [13, 34],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 10, "depth": 6, "offset": [0, -3]},
+      "interactions": [{"name": "merchant", "offset": [0, 8], "reach": 18}]
+    },
+    "merchant_green": {
+      "image": "art/props/merchant_green.png", "anchor_px": [13, 34],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 10, "depth": 6, "offset": [0, -3]},
+      "interactions": [{"name": "merchant", "offset": [0, 8], "reach": 18}]
+    },
+    "boy_ladle": {
+      "image": "art/props/boy_ladle.png", "anchor_px": [13, 34],
+      "occlusion": "low", "solid": true,
+      "footprint": {"shape": "rect", "width": 10, "depth": 6, "offset": [0, -3]},
+      "interactions": [{"name": "well_boy", "offset": [0, 8], "reach": 18}]
+    }
+  },
+  "objects": [
+    {"id": "canopy-nw", "prop": "canopy_a", "x": 96, "y": 132},
+    {"id": "canopy-ne", "prop": "canopy_b", "x": 416, "y": 132},
+    {"id": "canopy-sw", "prop": "canopy_b", "x": 96, "y": 304},
+    {"id": "canopy-se", "prop": "canopy_a", "x": 416, "y": 304},
+    {"id": "loft-ne", "prop": "loft", "x": 360, "y": 100},
+    {"id": "loft-sw", "prop": "loft", "x": 152, "y": 284},
+    {"id": "claim-nw", "prop": "claim_post", "x": 196, "y": 168},
+    {"id": "claim-se", "prop": "claim_post", "x": 316, "y": 232},
+    {"id": "jar-nw", "prop": "jar", "x": 140, "y": 148},
+    {"id": "jar-ne", "prop": "jar", "x": 376, "y": 148},
+    {"id": "jar-sw", "prop": "jar", "x": 140, "y": 268},
+    {"id": "jar-se", "prop": "jar", "x": 376, "y": 268},
+    {"id": "basket-w", "prop": "basket", "x": 62, "y": 180},
+    {"id": "basket-e", "prop": "basket", "x": 450, "y": 180},
+    {"id": "palm-nw", "prop": "palm", "x": 40, "y": 44},
+    {"id": "palm-ne", "prop": "palm", "x": 472, "y": 44},
+    {"id": "palm-sw", "prop": "palm", "x": 40, "y": 340},
+    {"id": "palm-se", "prop": "palm", "x": 472, "y": 340},
+    {"id": "rug-n", "prop": "rug", "x": 256, "y": 76},
+    {"id": "rug-s", "prop": "rug", "x": 256, "y": 308},
+    {"id": "rug-w", "prop": "rug", "x": 96, "y": 232},
+    {"id": "rug-e", "prop": "rug", "x": 416, "y": 232},
+    {"id": "merchant-west", "prop": "merchant_blue", "x": 164, "y": 196},
+    {"id": "merchant-east", "prop": "merchant_red", "x": 348, "y": 196},
+    {"id": "merchant-north", "prop": "merchant_green", "x": 256, "y": 108},
+    {"id": "well-boy", "prop": "boy_ladle", "x": 256, "y": 264}
+  ],
+  "interactions": [
+    {"id": "cistern-s", "x": 256, "y": 248, "reach": 18},
+    {"id": "cistern-n", "x": 256, "y": 136, "reach": 18},
+    {"id": "cistern-w", "x": 196, "y": 192, "reach": 18},
+    {"id": "cistern-e", "x": 316, "y": 192, "reach": 18}
+  ],
+  "spawns": [
+    {"id": "start", "x": 256, "y": 348, "facing": "up"}
+  ]
+}

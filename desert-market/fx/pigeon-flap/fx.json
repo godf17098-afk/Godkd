@@ -1,0 +1,518 @@
+{
+  "schema": "generate2dsprite.pixelfx.v1",
+  "tool": {
+    "name": "fx_pixelfx",
+    "version": "1.0.0"
+  },
+  "artSource": "code-drawn by pixelfx (third-party code-driven pixel-art effects, MIT)",
+  "pixelfx": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "remote": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "dirty": false,
+    "version": "0.3.1",
+    "license": "MIT",
+    "copyright": [
+      "Copyright (c) 2026 Patch",
+      "Copyright (c) 2026 Hugo Duprez"
+    ]
+  },
+  "credits": "CREDITS.txt (pixelfx LICENSE and NOTICE.md; ship it with the frames)",
+  "effect": {
+    "id": "critters/bird",
+    "name": "Bird",
+    "loop": true,
+    "fps": 30.0,
+    "frames": 72,
+    "frameSize": [
+      112,
+      80
+    ],
+    "pivot": [
+      56,
+      40
+    ],
+    "act": null
+  },
+  "options": {
+    "palette": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ]
+  },
+  "seed": null,
+  "actor": false,
+  "recolour": {
+    "ramp": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ],
+    "snap": {
+      "path": "../../styles/finegrain/palette.json",
+      "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+      "bytes": 503,
+      "colors": 22
+    }
+  },
+  "alpha": "binary",
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "pivot": [
+      56,
+      40
+    ],
+    "note": "pivot is the effect's origin in frame px (pixelfx meta.origin): place it on the caster's hand, the target or the floor point the effect is drawn around"
+  },
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "fx_pixelfx v1: pixelfx tools/render.mjs --sheet --no-actor --bg none (the effect alone on transparency), sliced by its Aseprite JSON, optional binary alpha and nearest-colour snap (luminance-weighted RGB), re-packed",
+    "notProven": [
+      "That the effect reads at the game's scale and against its backgrounds (look at preview.gif and in the game).",
+      "Timing against the character's action (pivot and hit frames are the effect's own; place it in the game).",
+      "That the license notice reaches the player-facing credits: CREDITS.txt must ship with the frames."
+    ],
+    "checks": [
+      {
+        "id": "frames",
+        "status": "pass",
+        "value": 72,
+        "threshold": 72
+      },
+      {
+        "id": "not-empty",
+        "status": "pass",
+        "value": 403,
+        "threshold": 1
+      },
+      {
+        "id": "edge-contact",
+        "status": "pass",
+        "value": [],
+        "threshold": [],
+        "note": "frames with visible pixels on the canvas border (a cut glow shows as a box)"
+      },
+      {
+        "id": "colours",
+        "status": "skipped",
+        "value": 13,
+        "threshold": null,
+        "note": "distinct colours over every frame (a measurement, not a gate)"
+      },
+      {
+        "id": "alpha-levels",
+        "status": "skipped",
+        "value": 2,
+        "threshold": null,
+        "note": "2 = binary alpha (the default); more = --alpha keep: soft, near-black glow edges"
+      },
+      {
+        "id": "palette-fit",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../styles/finegrain/palette.json",
+        "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+        "bytes": 503
+      }
+    ],
+    "outputs": [
+      {
+        "path": "frames/bird_000.png",
+        "sha256": "97afac83472b94c86e5f210ca495d60912268aba1dd19e8dbef54e04bd12070e",
+        "bytes": 831
+      },
+      {
+        "path": "frames/bird_001.png",
+        "sha256": "b785f56f0f749853c5662c8d38ca542e66acfb3beeb385bdaaecc04fb1c767cf",
+        "bytes": 767
+      },
+      {
+        "path": "frames/bird_002.png",
+        "sha256": "5fe5f34692720644b5ce5fcc608d653d7dc954a9ae1edf7de10fc18bdd4da9c8",
+        "bytes": 639
+      },
+      {
+        "path": "frames/bird_003.png",
+        "sha256": "fccebc98e0fd7c8edb9e725c70950458f3c9491802dc601307c56da66b4a393a",
+        "bytes": 628
+      },
+      {
+        "path": "frames/bird_004.png",
+        "sha256": "62ae313b4c7265403fcc5905a7ffe3e853ef02a71fa15098bf9c7a0c478cdb57",
+        "bytes": 696
+      },
+      {
+        "path": "frames/bird_005.png",
+        "sha256": "03dd2e2e869511112075cfa6e819ef41d38b0fb5e9dfbd2b12cb768112572817",
+        "bytes": 679
+      },
+      {
+        "path": "frames/bird_006.png",
+        "sha256": "07a0cefbd4f344caa10c8f745e081f111bf917a21e0a225a92fbb5eec7f68609",
+        "bytes": 636
+      },
+      {
+        "path": "frames/bird_007.png",
+        "sha256": "d7a520db7d2e210ca474e582b861cb079b98eaefeff606205f868dd47cde5950",
+        "bytes": 612
+      },
+      {
+        "path": "frames/bird_008.png",
+        "sha256": "d108b2ec6d10e81d32b634fed6f0732600c4a1e0b0f2aea89a90e9b6c346171c",
+        "bytes": 660
+      },
+      {
+        "path": "frames/bird_009.png",
+        "sha256": "1a877acc87938092667bc901bdd4326606c3a71ad7911a37fb6ca8308d5c99af",
+        "bytes": 740
+      },
+      {
+        "path": "frames/bird_010.png",
+        "sha256": "7e8a55b7804cc60d68419509ebb67c54f2b4228d422263a22ec9824d402ed15b",
+        "bytes": 781
+      },
+      {
+        "path": "frames/bird_011.png",
+        "sha256": "9b884cea8bc708cf4fb8ec65f2b544143de1716426314b607fa4339fd66701c5",
+        "bytes": 827
+      },
+      {
+        "path": "frames/bird_012.png",
+        "sha256": "0b89a543f7f1e3f765719890cd0895db522dc5b59700f34a4409070951f6e8d7",
+        "bytes": 786
+      },
+      {
+        "path": "frames/bird_013.png",
+        "sha256": "b6e817911e654629424837fb9a6141f882a7a50d2571a8df88611b5c8a38896f",
+        "bytes": 691
+      },
+      {
+        "path": "frames/bird_014.png",
+        "sha256": "795442ba6620921591cbc9679f21ee7b038bb9fd05a791eea4016d009633fe8a",
+        "bytes": 629
+      },
+      {
+        "path": "frames/bird_015.png",
+        "sha256": "becd8fc9b92b77e2de2c6db3f24d7ea3424da2a5b139365584182f73c7e95d14",
+        "bytes": 711
+      },
+      {
+        "path": "frames/bird_016.png",
+        "sha256": "3ee890a80b79df43da78c1f03e0e8971ea856c7d28cf9716e1ff40db39726118",
+        "bytes": 704
+      },
+      {
+        "path": "frames/bird_017.png",
+        "sha256": "90db019845d3c29daf96a895612a98ec0720ab0297c644a7965e7fe3cacb5f5f",
+        "bytes": 651
+      },
+      {
+        "path": "frames/bird_018.png",
+        "sha256": "dce9632eb286aec236976a2fe476d73519f565d74c479165a9488bff4550e50d",
+        "bytes": 629
+      },
+      {
+        "path": "frames/bird_019.png",
+        "sha256": "782499b1ef00b5ea152ad28400ee4f844c021498583c1d41338a80d575759d61",
+        "bytes": 692
+      },
+      {
+        "path": "frames/bird_020.png",
+        "sha256": "86594bb10b4e5413e6fb456f842b61adc307251650249f0191586cd3d3bcfd70",
+        "bytes": 745
+      },
+      {
+        "path": "frames/bird_021.png",
+        "sha256": "b9b0683f05511cdb326cbe17bee2a59ea07bed69ad38cf486e8b585ef0400731",
+        "bytes": 782
+      },
+      {
+        "path": "frames/bird_022.png",
+        "sha256": "f604a4fe08f0a4decdfdae2186ab3d935f0c745b4d0b6f97b014777ba7af947e",
+        "bytes": 830
+      },
+      {
+        "path": "frames/bird_023.png",
+        "sha256": "9de7f5bd92e5cea51f58c2cb237dc45e010f2a3bfe9b7e7c5538c1a4be7d058a",
+        "bytes": 806
+      },
+      {
+        "path": "frames/bird_024.png",
+        "sha256": "62da262d6ce8939e581d4fe7e260d231824ed03d7b15a18cb03898f15578cc92",
+        "bytes": 704
+      },
+      {
+        "path": "frames/bird_025.png",
+        "sha256": "eabd7bb4c3ca3693b1f5af83928cac66902b41c1e007cf211888659709069cfb",
+        "bytes": 624
+      },
+      {
+        "path": "frames/bird_026.png",
+        "sha256": "2dbcf31b03becb19bf9610978b8e94689644c195cc1a6dca1144fe0d39b2ee09",
+        "bytes": 649
+      },
+      {
+        "path": "frames/bird_027.png",
+        "sha256": "8044c49b9ee84bf6aa59a6a8f5bdbcd6dd37a3a92a2f09271f755c82f2faeefb",
+        "bytes": 687
+      },
+      {
+        "path": "frames/bird_028.png",
+        "sha256": "8915e82ae7d14801ff2488d6f92897d55bc4298701269a8e43d76c13195a5754",
+        "bytes": 704
+      },
+      {
+        "path": "frames/bird_029.png",
+        "sha256": "7f6b4a5810e700ffd1e4414c38b652031eef201b670d7ef689aa7450815970f1",
+        "bytes": 630
+      },
+      {
+        "path": "frames/bird_030.png",
+        "sha256": "91fb7a51467673ff1880de1b0b0e7c3b28742831ff18abb1c9fd69ad35ef86bf",
+        "bytes": 633
+      },
+      {
+        "path": "frames/bird_031.png",
+        "sha256": "c3e36778ad88ce7a48230718d90316497c50864d021b4b8f28f9e16927ad5b97",
+        "bytes": 738
+      },
+      {
+        "path": "frames/bird_032.png",
+        "sha256": "678e38ab8e06fb25151eb3fc20dddd2612ac7b8fb4bcc7ab03d140d8b7dd058a",
+        "bytes": 793
+      },
+      {
+        "path": "frames/bird_033.png",
+        "sha256": "c7ef68cf32200d52ad8d100e34b1e99ebece5ebc18fd94fe786c77b43d6f2af3",
+        "bytes": 806
+      },
+      {
+        "path": "frames/bird_034.png",
+        "sha256": "92abb5847093f908bb9def6d67f8b5612fd0e078a24b60431270ea1e4ecab840",
+        "bytes": 833
+      },
+      {
+        "path": "frames/bird_035.png",
+        "sha256": "d655bd48789f7d2d27ffe3bc43620c2a0595cff829e81210a7fc4588a603bc1f",
+        "bytes": 790
+      },
+      {
+        "path": "frames/bird_036.png",
+        "sha256": "c6affd55c73c7f70a5ef06a6abd78c6155f2ddd32f4bd2fc422bd7bdea6be086",
+        "bytes": 651
+      },
+      {
+        "path": "frames/bird_037.png",
+        "sha256": "621dfa1447998b23c344a40a98ddd705ba032c235e481e47b17969801007766f",
+        "bytes": 632
+      },
+      {
+        "path": "frames/bird_038.png",
+        "sha256": "db1f14d71f72d1431097fad25796a8463fa6a25c2b541e1ed71683b95a6149bd",
+        "bytes": 709
+      },
+      {
+        "path": "frames/bird_039.png",
+        "sha256": "fc5d1def6b57204b57f41bb01e6cda52365e875dffc0aade8ab29a0cb307a2c4",
+        "bytes": 706
+      },
+      {
+        "path": "frames/bird_040.png",
+        "sha256": "5ca91ed489c38dde09579eff34028361c13ac529dc38208ea5c96c54b4f9cc44",
+        "bytes": 654
+      },
+      {
+        "path": "frames/bird_041.png",
+        "sha256": "f75cbcb6a8e629987bc74c92cbc6aac95338373012ae828cfacb18687d4f7f12",
+        "bytes": 636
+      },
+      {
+        "path": "frames/bird_042.png",
+        "sha256": "f29c778b054046739432242f1ee010a04488cf7130a62c91d449b00ec2fa72b2",
+        "bytes": 734
+      },
+      {
+        "path": "frames/bird_043.png",
+        "sha256": "7cfca77f003820c1e1221df3fe8812b107a1ea08b29f42cf1875a8cc98b50f73",
+        "bytes": 785
+      },
+      {
+        "path": "frames/bird_044.png",
+        "sha256": "f5c2ce59b6c9e558f75fd3c2fb8858640cd2b65c79cf696ec0e49e81e3aec850",
+        "bytes": 814
+      },
+      {
+        "path": "frames/bird_045.png",
+        "sha256": "7e4f79a7b30ca0ec9a39bf308f3bac3c1250ab4676f760bdc7b60fe90e943d13",
+        "bytes": 859
+      },
+      {
+        "path": "frames/bird_046.png",
+        "sha256": "0339475aa1fb8c8cf1b00346c6801c7d3080ef3237be5fe8fc95ee9685317ec9",
+        "bytes": 834
+      },
+      {
+        "path": "frames/bird_047.png",
+        "sha256": "0c6af67ee6e97ad6353eca1518bc680b5595f0c50cd56f5adf8ed201d7b8a431",
+        "bytes": 832
+      },
+      {
+        "path": "frames/bird_048.png",
+        "sha256": "4966e9aba14ee5c10bef039d8f9a339004fa99720b134b017b7cc75a5b8956f8",
+        "bytes": 801
+      },
+      {
+        "path": "frames/bird_049.png",
+        "sha256": "fbfe5344f9e5e156bca6a3f706fe4b6586caf109f43eb11793fde3f6800fa25e",
+        "bytes": 794
+      },
+      {
+        "path": "frames/bird_050.png",
+        "sha256": "9220b5b38fe9861502ce5044684e3d115900e2670346bf74c83ca4e01a9ef0f5",
+        "bytes": 766
+      },
+      {
+        "path": "frames/bird_051.png",
+        "sha256": "29b00e9fa4f06a30e74d73d7bc620b4594ee8ef249d729e3539517015710dccc",
+        "bytes": 758
+      },
+      {
+        "path": "frames/bird_052.png",
+        "sha256": "7132613f9d42c879e4b16c5d57d71735292eee0a6460c95a671d8307af1dc78b",
+        "bytes": 752
+      },
+      {
+        "path": "frames/bird_053.png",
+        "sha256": "a050408c59901791078e39be5b9a867e21ea7d0d5958834801b9ed3514aa7233",
+        "bytes": 774
+      },
+      {
+        "path": "frames/bird_054.png",
+        "sha256": "0588266805824cda7b5be2621a99f6ce13a89c2fcdcf68b8dfc3b54fb919fecd",
+        "bytes": 765
+      },
+      {
+        "path": "frames/bird_055.png",
+        "sha256": "d85f02949967756b8b49cb65507889f8020cd6e032e6fb87edb36edae7e3d680",
+        "bytes": 761
+      },
+      {
+        "path": "frames/bird_056.png",
+        "sha256": "c0a369b437192b93def9632d618bbd86b7e6a5edd193587158225b2e9c0fe9cd",
+        "bytes": 737
+      },
+      {
+        "path": "frames/bird_057.png",
+        "sha256": "635ea93e211cf56b9be1c7b96f63893ddb7d2bcba7be4825873b249bb84f2d15",
+        "bytes": 747
+      },
+      {
+        "path": "frames/bird_058.png",
+        "sha256": "867e791ed60326103e05277123e18fb63cde39dc9bc6839d3edc6fbaecae5b12",
+        "bytes": 745
+      },
+      {
+        "path": "frames/bird_059.png",
+        "sha256": "4e0b7d90e95cfe147a7e84dc9a6fbd420cf7f9282146fb01a6e38485d7fcdb55",
+        "bytes": 744
+      },
+      {
+        "path": "frames/bird_060.png",
+        "sha256": "264e80e581e3b242b2d163bcaf16ed2a07a5bb6bb4903d3fefa232445daaae8d",
+        "bytes": 743
+      },
+      {
+        "path": "frames/bird_061.png",
+        "sha256": "5f93950291b85c1a4d3c8accbba6b000fc99cfdf201da3401623bf600eb477f5",
+        "bytes": 732
+      },
+      {
+        "path": "frames/bird_062.png",
+        "sha256": "5857330384445b2c9fbb89bbc5f4bf5f37bcb623331183946d81617d50bb2aca",
+        "bytes": 723
+      },
+      {
+        "path": "frames/bird_063.png",
+        "sha256": "467a10d2b941aab0c854f1b4f41960d6574a66be80c30a73a72e8026ab63df42",
+        "bytes": 732
+      },
+      {
+        "path": "frames/bird_064.png",
+        "sha256": "6016f49dcd6bcf595b2c76e8d48d27982039fb8e1f2244e23af1b42eb8e4c88f",
+        "bytes": 733
+      },
+      {
+        "path": "frames/bird_065.png",
+        "sha256": "d3908d833d55676bb962c12c7c1921febc26785d8713502ef6ab21ed53a297b0",
+        "bytes": 732
+      },
+      {
+        "path": "frames/bird_066.png",
+        "sha256": "480a102b95dc05806077c00efce49ced73767fadf8e4d73be5a326a2629b5a56",
+        "bytes": 718
+      },
+      {
+        "path": "frames/bird_067.png",
+        "sha256": "ae8cc6bc1f29301df208a1959f8af7ebca64ebff005644d2a3d432e098a5ef3f",
+        "bytes": 727
+      },
+      {
+        "path": "frames/bird_068.png",
+        "sha256": "a6d4e888afb47bec4bad1b42bcda3be8559d1432eb132933fea494dfe4a13ea9",
+        "bytes": 747
+      },
+      {
+        "path": "frames/bird_069.png",
+        "sha256": "d446a198fbce5987448552fd8a8555e24972a575fce91ddb534b4a3924d8db36",
+        "bytes": 757
+      },
+      {
+        "path": "frames/bird_070.png",
+        "sha256": "aacb961bc224c7982448ce28566128d26691803f22676b50f8565ebf33988e92",
+        "bytes": 780
+      },
+      {
+        "path": "frames/bird_071.png",
+        "sha256": "e4989f93bbef895e25da9ab8668c52164ff3a2f55fcf17708b4528502005e8ce",
+        "bytes": 798
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "ca8a51e18498393c3fe528417828fc5cc5a1a5dbccaae1c8df68f53b5baacdb9",
+        "bytes": 18402
+      },
+      {
+        "path": "sheet.json",
+        "sha256": "42ad3606330cc541343514bab4b26ce2658bbb50ee19703d29d80034d6ff6cea",
+        "bytes": 27603
+      },
+      {
+        "path": "preview.gif",
+        "sha256": "ccdc8c0233e81c81bde7ec8767556d6edfccdea0a2eea61543c071b020f22c3a",
+        "bytes": 45271
+      },
+      {
+        "path": "CREDITS.txt",
+        "sha256": "01f656c6cf5676f1bcb303632b5c2e19c41e482ed8d029d1a14662e6df9614ca",
+        "bytes": 2278
+      }
+    ],
+    "tool": {
+      "name": "fx_pixelfx",
+      "version": "1.0.0"
+    }
+  }
+}

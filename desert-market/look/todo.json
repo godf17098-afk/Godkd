@@ -1,0 +1,67 @@
+{
+  "schema": "generate2dmap.scene_words.v1",
+  "tool": {
+    "name": "scene_words",
+    "version": "1.0.0"
+  },
+  "plan": {
+    "path": "look.json",
+    "sha256": "c665c1831613328b7b8d2524aab75c93ecb62c074c318d3cb00e4be8f329024a",
+    "bytes": 2464
+  },
+  "cells": 384,
+  "hero": 56,
+  "heroPx": 224,
+  "todo": [
+    {
+      "name": "finegrain",
+      "prompt": "finegrain.txt",
+      "size": "1536x1024",
+      "references": [],
+      "outDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/desert-market/look/finegrain"
+    },
+    {
+      "name": "woodentoys",
+      "prompt": "woodentoys.txt",
+      "size": "1536x1024",
+      "references": [],
+      "outDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/desert-market/look/woodentoys"
+    },
+    {
+      "name": "inkline",
+      "prompt": "inkline.txt",
+      "size": "1536x1024",
+      "references": [],
+      "outDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/desert-market/look/inkline"
+    },
+    {
+      "name": "chalk",
+      "prompt": "chalk.txt",
+      "size": "1536x1024",
+      "references": [],
+      "outDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/desert-market/look/chalk"
+    }
+  ],
+  "grounds": {
+    "finegrain": [
+      "magenta",
+      "blue",
+      "green"
+    ],
+    "woodentoys": [
+      "magenta",
+      "blue",
+      "green"
+    ],
+    "inkline": [
+      "blue",
+      "green"
+    ],
+    "chalk": [
+      "blue",
+      "green"
+    ]
+  },
+  "warnings": [],
+  "next": "route_media.py image --prompt-file PROMPT --size SIZE [--reference FILE ...] --out-dir OUTDIR for every entry (all at the same time), then lay --hero 224 them side by side and let the user choose or mix."
+}

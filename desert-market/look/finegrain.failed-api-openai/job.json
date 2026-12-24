@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://api.openai.com/v1",
+  "endpoint": "https://api.openai.com/v1/images/generations",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1536x1024"
+  },
+  "promptSha256": "95ce8abd575575faed94909cc4e28daf65955200448d424936a2c4e6b206fd27",
+  "references": [],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/desert-market/look/finegrain",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1536x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "9f64cbb8aa3c8cc5e4ec8b0f2bb1e932d81913033e5e7cea488e6abc7f6059cf",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1536x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-10-06",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "api.openai.com"
+  },
+  "status": "failed",
+  "clientRequestId": "c9c3301c2547455ab640eaed24d626b4",
+  "receipt": {
+    "startedAt": "2026-12-24T21:03:25.602Z",
+    "submittedAt": "2026-12-24T21:03:25.611Z",
+    "completedAt": "2026-12-24T21:03:26.771Z",
+    "wallMs": 1170,
+    "providerMs": 1159,
+    "attempt": 1,
+    "purpose": "style sample: desert water-rights market at noon",
+    "toolVersion": "generate_media/1.0.0",
+    "outcomeCode": "auth"
+  },
+  "ledger": {
+    "projectDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae",
+    "reservationId": "8041c830512d4d50a360f668fa375f7e",
+    "status": "failed"
+  },
+  "providerRequestId": "req_476926d05ec54f42bf635474f74b185f",
+  "error": {
+    "httpStatus": 401,
+    "code": "invalid_api_key",
+    "type": "invalid_request_error",
+    "message": "Incorrect API key provided: .. You can find your API key at [url]",
+    "requestId": "req_476926d05ec54f42bf635474f74b185f"
+  },
+  "errorType": "MediaError"
+}

@@ -1,0 +1,13 @@
+{
+  "view": "above",
+  "cells": 384,
+  "hero": 56,
+  "place": "A small water-rights market at noon in a desert of yellow clay: a shallow walled cistern of striped kiln tile with notched clay claim-posts around it, a low square of tile stalls and braided hair-fibre shade canopies stretched between short tile piers, and two small pigeon lofts of kiln tile where white pigeons perch and flutter down to the water. The hero is a slim young pigeon trainer with close-cropped dark hair, a short indigo-dyed linen coat over a pale undyed tunic, a narrow woven belt and one small white pigeon perched on his left shoulder; his build is lean and he walks with quick light steps. One stall keeper and one boy carrying a copper ladle stand nearby. Seen from a steep top-down angle: a thing shows its whole front and a little of its top, nothing above the walls is in view. Noon is told only by bleached clay ground and narrow deep shade directly beneath the canopies, with the cistern water bright and still.",
+  "manners": {
+    "finegrain": "Fine-grain 32-colour pixel art: one-cell warm outlines only on figures and doorways, four gentle tones per material, small scattered pixel marks in the sand; even, uncluttered ground with richly detailed stall shelves; pale sand, lapis and saffron; roundness modeled by a soft four-step gradient.",
+    "woodentoys": "Painted wooden toys: chunky rounded forms with thick dark-brown painted edges, glossy solid toy colours, small squat stalls and tall round jars, cheerful and full of little objects, mustard, turquoise, coral and cream, roundness by a bright painted highlight.",
+    "inkline": "Ink-line pixel art: thin dark sepia outlines that swell at stone corners and break on cloth; three tones per material plus short diagonal hatch marks for shade; stalls crowded with baskets and rope, the central lane open; muted ochre, dusty rose and slate; roundness shown by hatch direction.",
+    "chalk": "Chalk pastel on sand-coloured board: soft crumbly edges without lines, three dusty tones per material with visible chalk grain, generous open ground and lightly hatched stall awnings, pale gold, faded rose and dusty turquoise, roundness by a smudged shadow."
+  },
+  "without": "no lanterns, no wooden barrels, no wooden crates, no banners or signs with letters, no cobbles or paving stones, no crystals, no mushrooms, no vines, no palm trees, no pyramids, no carpets, no camels, no writing of any kind, no sky or horizon"
+}

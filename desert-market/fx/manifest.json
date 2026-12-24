@@ -1,0 +1,79 @@
+[
+  {
+    "id": "weather/god-rays",
+    "label": "noon-rays",
+    "kind": "loop",
+    "frames": 300,
+    "size": [
+      320,
+      180
+    ],
+    "qa": null
+  },
+  {
+    "id": "water/ripples",
+    "label": "cistern-ripples",
+    "kind": "loop",
+    "frames": 60,
+    "size": [
+      136,
+      52
+    ],
+    "qa": null
+  },
+  {
+    "id": "water/splash",
+    "label": "water-splash",
+    "kind": "once",
+    "frames": 76,
+    "size": [
+      176,
+      100
+    ],
+    "qa": null
+  },
+  {
+    "id": "critters/bird",
+    "label": "pigeon-flap",
+    "kind": "loop",
+    "frames": 72,
+    "size": [
+      112,
+      80
+    ],
+    "qa": null
+  },
+  {
+    "id": "holy/feather-burst",
+    "label": "feather-burst",
+    "kind": "once",
+    "frames": 91,
+    "size": [
+      160,
+      160
+    ],
+    "qa": null
+  },
+  {
+    "id": "holy/sunburst",
+    "label": "sun-glint",
+    "kind": "loop",
+    "frames": 120,
+    "size": [
+      128,
+      128
+    ],
+    "qa": null
+  },
+  {
+    "id": "status/haste",
+    "label": "sand-scuff",
+    "kind": "once",
+    "frames": 36,
+    "size": [
+      100,
+      56
+    ],
+    "qa": null
+  }
+]

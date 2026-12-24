@@ -1,0 +1,49 @@
+{
+  "schema": "generate2dmap.scene_words.v1",
+  "tool": {
+    "name": "scene_words",
+    "version": "1.0.0"
+  },
+  "drawn": [
+    {
+      "pixels": "Fine-grain 32-colour pixel art: one-cell warm outlines only on figures and doorways, four gentle tones per material, small scattered pixel marks in the sand; even, uncluttered ground with richly detailed stall shelves; pale sand, lapis and saffron; roundness modeled by a soft four-step gradient.",
+      "hand": "Painted wooden toys: chunky rounded forms with thick dark-brown painted edges, glossy solid toy colours, small squat stalls and tall round jars, cheerful and full of little objects, mustard, turquoise, coral and cream, roundness by a bright painted highlight."
+    },
+    {
+      "pixels": "Ink-line pixel art: thin dark sepia outlines that swell at stone corners and break on cloth; three tones per material plus short diagonal hatch marks for shade; stalls crowded with baskets and rope, the central lane open; muted ochre, dusty rose and slate; roundness shown by hatch direction.",
+      "hand": "Chalk pastel on sand-coloured board: soft crumbly edges without lines, three dusty tones per material with visible chalk grain, generous open ground and lightly hatched stall awnings, pale gold, faded rose and dusty turquoise, roundness by a smudged shadow."
+    }
+  ],
+  "numbers": {
+    "pixels": [
+      5,
+      3
+    ],
+    "hand": [
+      3,
+      8
+    ]
+  },
+  "ideas": {
+    "pixels": [
+      "16-colour crisp pixel art: a single dark umber outline around figures, awnings and pots; two flat tones per material with no smooth blend; checker dither only where two grounds meet; calm open walking lanes and busy stall fronts; chalky ochre, faded teal and brick red; a round thing gets one darker tone on its lower-right side.",
+      "8-colour low-bit pixel art: no outlines at all, one shape ends where the next colour begins; broad stepped pixel blocks, three or four tones per material at most; most of the square left empty sand with small clusters of jars and canopies at the edges; warm sand, clay orange and one cool blue for water; roundness only by stepped tone bands.",
+      "Ink-line pixel art: thin dark sepia outlines that swell at stone corners and break on cloth; three tones per material plus short diagonal hatch marks for shade; stalls crowded with baskets and rope, the central lane open; muted ochre, dusty rose and slate; roundness shown by hatch direction.",
+      "Bold contour pixel art: thick near-black two-cell outlines around every object, flat saturated fills with no interior shading, square-cornered buildings and rounded jars; crowded stall rows and a stark empty square; strong vermilion, butter yellow and deep turquoise; roundness shown only by the contour stepping.",
+      "Fine-grain 32-colour pixel art: one-cell warm outlines only on figures and doorways, four gentle tones per material, small scattered pixel marks in the sand; even, uncluttered ground with richly detailed stall shelves; pale sand, lapis and saffron; roundness modeled by a soft four-step gradient.",
+      "Stained-glass pixel art: dark lead lines two cells wide divide flat jewel-coloured panels, three tones per panel, no dither, geometric angular stalls and round water jars; calm strips of ground between dense colour blocks; amber, cobalt and pomegranate; roundness by a lighter upper panel.",
+      "Etched pixel art: no outlines, forms read by parallel one-cell groove lines running down walls and across cloth, two tones per material; wide quiet sand and tight rows of low stalls; sun-bleached bone, umber and dull indigo; roundness by curved grooves.",
+      "Paper-cut pixel art: hard silhouettes with no outline, one flat colour per material plus a single offset shadow tone, crisp jagged edges, tiny sparse details; large calm ground with a few tall bold canopies; pale butter, terracotta and olive; roundness by a stepped crescent of shadow."
+    ],
+    "hand": [
+      "Gouache poster paint: no outlines, edges meet at soft colour changes, three to four dry-brushed tones per material, calm wide square and crowded stall fronts, bleached ochre, chalk white, terracotta and faded blue, roundness by a brushed darker underside.",
+      "A linocut in three inks: black carved seams and cut notches, bare warm paper left for sunlit ground, one terracotta-red ink and one teal ink, parallel hatch strokes instead of blended tones, crooked blocky shapes, roundness by an arc of cut white notches.",
+      "Painted wooden toys: chunky rounded forms with thick dark-brown painted edges, glossy solid toy colours, small squat stalls and tall round jars, cheerful and full of little objects, mustard, turquoise, coral and cream, roundness by a bright painted highlight.",
+      "Wool stitches on cloth: rows of visible woollen stitches two cells wide with a one-cell gap, no outlines, soft muted spice colours, puffy rounded shapes, calm stitched sand and densely sewn awnings, roundness by a change in stitch direction.",
+      "Watercolour wash on rough paper: bleeding edges with no line, two translucent tones per material with paper showing through, airy empty sand and clustered damp-coloured stalls, pale apricot, dusty violet and sea green, roundness by a pooled darker rim.",
+      "Woodblock print in earth pigments: firm dark-brown carved outlines, flat earth pigments with grain, short gouge marks for texture, broad calm lanes and stacked baskets, burnt sienna, ochre and indigo, roundness by a thick carved crescent.",
+      "Screenprint of cut paper shapes: overlapping flat paper shapes with no contour, crisp torn edges and one offset paper shadow, two tones per material, spare ground with bold layered awnings, cream, vermilion and cobalt, roundness by a half-moon cut in a darker tone.",
+      "Chalk pastel on sand-coloured board: soft crumbly edges without lines, three dusty tones per material with visible chalk grain, generous open ground and lightly hatched stall awnings, pale gold, faded rose and dusty turquoise, roundness by a smudged shadow."
+    ]
+  }
+}

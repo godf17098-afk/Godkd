@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "provider": "gemini",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://generativelanguage.googleapis.com/v1beta",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-image:generateContent",
+  "requestedModel": "gemini-3.1-flash-image",
+  "options": {
+    "model": "gemini-3.1-flash-image",
+    "generationConfig": {
+      "responseModalities": [
+        "IMAGE"
+      ],
+      "imageConfig": {
+        "aspectRatio": "3:2",
+        "imageSize": "2K"
+      }
+    }
+  },
+  "promptSha256": "bef69c2a043c289e377b25ecd1fd78b46bfe3238430d0c5ddbc83de053005482",
+  "references": [],
+  "lastFrame": null,
+  "keyEnv": "GOOGLE_API_KEY or GEMINI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/desert-market/look/woodentoys",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "resolution": "2K"
+    },
+    "inputs": null,
+    "note": "thinking and text tokens are not included; input image tokens are not included"
+  },
+  "fingerprint": "e0e6b54d32d83ab80f4ff7042bcfe4775c8978b46b2174f6d3cad2a761c27808",
+  "estimate": {
+    "usd": 0.101,
+    "currency": "USD",
+    "basis": "1 output_image x 0.101 = 0.101 USD list price (verified 2026-10-06); excludes tax and rejected attempts; thinking and text tokens are not included; input image tokens are not included",
+    "pricesVersion": "2026-10-06",
+    "items": [
+      {
+        "unit": "output_image",
+        "quantity": 1,
+        "usdEach": 0.101,
+        "usd": 0.101,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing",
+        "verifiedAt": "2026-10-06",
+        "resolution": "2K"
+      }
+    ]
+  },
+  "consent": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-image",
+    "calls": 1,
+    "estimateUsd": 0.101,
+    "apiHost": "generativelanguage.googleapis.com"
+  },
+  "status": "failed",
+  "clientRequestId": "e7a08a267b474c16afc9104da6306e8a",
+  "receipt": {
+    "startedAt": "2026-12-24T21:03:41.243Z",
+    "submittedAt": "2026-12-24T21:03:41.247Z",
+    "completedAt": "2026-12-24T21:03:41.501Z",
+    "wallMs": 258,
+    "providerMs": 254,
+    "attempt": 1,
+    "purpose": "style sample: desert water-rights market at noon",
+    "toolVersion": "generate_media/1.0.0",
+    "outcomeCode": "quota"
+  },
+  "ledger": {
+    "projectDir": "/root/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae",
+    "reservationId": "f9f6ca5addde4c3fb7d64fddf980339f",
+    "status": "failed"
+  },
+  "error": {
+    "httpStatus": 429,
+    "code": "429",
+    "type": "RESOURCE_EXHAUSTED",
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: [url] To monitor your current usage, head to: [url] * Quota exceeded for metric: generativelanguage.googleapis.[blob], limit: 0, model: gemini-3.1-flash-image, description: Gener"
+  },
+  "errorType": "MediaError"
+}

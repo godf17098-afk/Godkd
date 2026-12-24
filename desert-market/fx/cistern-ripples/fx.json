@@ -1,0 +1,458 @@
+{
+  "schema": "generate2dsprite.pixelfx.v1",
+  "tool": {
+    "name": "fx_pixelfx",
+    "version": "1.0.0"
+  },
+  "artSource": "code-drawn by pixelfx (third-party code-driven pixel-art effects, MIT)",
+  "pixelfx": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "remote": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "dirty": false,
+    "version": "0.3.1",
+    "license": "MIT",
+    "copyright": [
+      "Copyright (c) 2026 Patch",
+      "Copyright (c) 2026 Hugo Duprez"
+    ]
+  },
+  "credits": "CREDITS.txt (pixelfx LICENSE and NOTICE.md; ship it with the frames)",
+  "effect": {
+    "id": "water/ripples",
+    "name": "Ripples",
+    "loop": true,
+    "fps": 30.0,
+    "frames": 60,
+    "frameSize": [
+      136,
+      52
+    ],
+    "pivot": [
+      68,
+      30
+    ],
+    "act": null
+  },
+  "options": {
+    "palette": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ]
+  },
+  "seed": null,
+  "actor": false,
+  "recolour": {
+    "ramp": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ],
+    "snap": {
+      "path": "../../styles/finegrain/palette.json",
+      "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+      "bytes": 503,
+      "colors": 22
+    }
+  },
+  "alpha": "binary",
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "pivot": [
+      68,
+      30
+    ],
+    "note": "pivot is the effect's origin in frame px (pixelfx meta.origin): place it on the caster's hand, the target or the floor point the effect is drawn around"
+  },
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "fx_pixelfx v1: pixelfx tools/render.mjs --sheet --no-actor --bg none (the effect alone on transparency), sliced by its Aseprite JSON, optional binary alpha and nearest-colour snap (luminance-weighted RGB), re-packed",
+    "notProven": [
+      "That the effect reads at the game's scale and against its backgrounds (look at preview.gif and in the game).",
+      "Timing against the character's action (pivot and hit frames are the effect's own; place it in the game).",
+      "That the license notice reaches the player-facing credits: CREDITS.txt must ship with the frames."
+    ],
+    "checks": [
+      {
+        "id": "frames",
+        "status": "pass",
+        "value": 60,
+        "threshold": 60
+      },
+      {
+        "id": "not-empty",
+        "status": "pass",
+        "value": 1762,
+        "threshold": 1
+      },
+      {
+        "id": "edge-contact",
+        "status": "pass",
+        "value": [],
+        "threshold": [],
+        "note": "frames with visible pixels on the canvas border (a cut glow shows as a box)"
+      },
+      {
+        "id": "colours",
+        "status": "skipped",
+        "value": 14,
+        "threshold": null,
+        "note": "distinct colours over every frame (a measurement, not a gate)"
+      },
+      {
+        "id": "alpha-levels",
+        "status": "skipped",
+        "value": 2,
+        "threshold": null,
+        "note": "2 = binary alpha (the default); more = --alpha keep: soft, near-black glow edges"
+      },
+      {
+        "id": "palette-fit",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../styles/finegrain/palette.json",
+        "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+        "bytes": 503
+      }
+    ],
+    "outputs": [
+      {
+        "path": "frames/ripples_000.png",
+        "sha256": "1737ff7c42ff432fb383713ac5f5a47d103b8bddd611888b4958c0a508d2d827",
+        "bytes": 1232
+      },
+      {
+        "path": "frames/ripples_001.png",
+        "sha256": "746c490973bf58252d298000f322058b75cceb0d6836312dded45cef9ca8c7b8",
+        "bytes": 1332
+      },
+      {
+        "path": "frames/ripples_002.png",
+        "sha256": "4abe62d399e7e9f42d305b7f5290b289ccbac76e95cf0fa850d05bae1887fab4",
+        "bytes": 1345
+      },
+      {
+        "path": "frames/ripples_003.png",
+        "sha256": "f78eddb88d8225c2f1b9f0d5d5bce81528e7c4e7c10284def85ae58e375d9bd9",
+        "bytes": 1324
+      },
+      {
+        "path": "frames/ripples_004.png",
+        "sha256": "5088cda70977ef40b3418b8b54dedf1723d1cb2d9e0b9352773c4cf531b0b53c",
+        "bytes": 1354
+      },
+      {
+        "path": "frames/ripples_005.png",
+        "sha256": "4f9b8a85140d3d52ef6911089686ac8bbdde891cc34b6eaa6b49e7be4a781b72",
+        "bytes": 1364
+      },
+      {
+        "path": "frames/ripples_006.png",
+        "sha256": "58a9bb088cfd516aced61481a6b4e7a3c91a5aee9a2b5f1ba43e248e9e669fed",
+        "bytes": 1462
+      },
+      {
+        "path": "frames/ripples_007.png",
+        "sha256": "abe063a053abe1866debad9f0fa731a7d473d53c7f7b52fc405554de3f8fef50",
+        "bytes": 1456
+      },
+      {
+        "path": "frames/ripples_008.png",
+        "sha256": "21045204d6c02ed4bddcdadec40a8b5380e080aa77533431e701592bd3eb7173",
+        "bytes": 1466
+      },
+      {
+        "path": "frames/ripples_009.png",
+        "sha256": "4541c97fbcae2265f1f836faf635be26a311b6386cd4db3ef72b4c0ced92bb85",
+        "bytes": 1468
+      },
+      {
+        "path": "frames/ripples_010.png",
+        "sha256": "36c5ae443eae7ebc9eca390c231ca208d678ebc3e32a53048d867c9eceb586a1",
+        "bytes": 1354
+      },
+      {
+        "path": "frames/ripples_011.png",
+        "sha256": "dd523cc9ed53d86e233a5d1a53c9dd29b3dcbd596c4cf7345fa866b458618c5a",
+        "bytes": 1334
+      },
+      {
+        "path": "frames/ripples_012.png",
+        "sha256": "7f795b1f97079a3236d30ac51c608d51f55decee1767f537f22217efa5304c85",
+        "bytes": 1280
+      },
+      {
+        "path": "frames/ripples_013.png",
+        "sha256": "5e83acfba3b63e5735f0255731ad93817abe9fbc39dd7bdb5dbb1fee1753b326",
+        "bytes": 1223
+      },
+      {
+        "path": "frames/ripples_014.png",
+        "sha256": "1ffa48f770841ceaaa99d9c04f56d1048c7e70207e102c4c83f32197a6bc9cf0",
+        "bytes": 1166
+      },
+      {
+        "path": "frames/ripples_015.png",
+        "sha256": "76463095dbc13e71660c44184f65cb34faf77ab1397ec4a24b320c36c9d442aa",
+        "bytes": 1251
+      },
+      {
+        "path": "frames/ripples_016.png",
+        "sha256": "5d30e91d42842ff894abeba6123d8948fb2e5ee2a5e0de1014bdba3eaf32c0fd",
+        "bytes": 1363
+      },
+      {
+        "path": "frames/ripples_017.png",
+        "sha256": "0939a5d0ec01ec28cde85670477284b9841310bc2cac559492a8fb0791d2feaf",
+        "bytes": 1311
+      },
+      {
+        "path": "frames/ripples_018.png",
+        "sha256": "4a9569c62ab479727dcd88ea6c36911a7da0a720660330e893a11b9bce79ced5",
+        "bytes": 1404
+      },
+      {
+        "path": "frames/ripples_019.png",
+        "sha256": "e3ee8ed90d692fb713402ba1d4cb094ee588975dfa2216ec27514dc78c251a05",
+        "bytes": 1376
+      },
+      {
+        "path": "frames/ripples_020.png",
+        "sha256": "3b0073a0d6b6455d4e107054a6020793deed204d007f0e4b8cdefc2c08afb35c",
+        "bytes": 1428
+      },
+      {
+        "path": "frames/ripples_021.png",
+        "sha256": "0f8d98c98b52852063232250cfef2a3078a808ce8a74b750e89874b23618f78f",
+        "bytes": 1368
+      },
+      {
+        "path": "frames/ripples_022.png",
+        "sha256": "e0d17d3d4f07ecab2793bb2998e13feb06b1a226903c2068d0c6bec732509d20",
+        "bytes": 1428
+      },
+      {
+        "path": "frames/ripples_023.png",
+        "sha256": "f2e1a91e0ff094cf721250165972188d05e4ce4cabcc8cfd26287fea78ec55eb",
+        "bytes": 1414
+      },
+      {
+        "path": "frames/ripples_024.png",
+        "sha256": "70ddf55f3d32c3a69953f93c3d94e3994b34784612c0aa5872b8a6535fe62a5f",
+        "bytes": 1415
+      },
+      {
+        "path": "frames/ripples_025.png",
+        "sha256": "32035c8f9e7431ccbdfc704128eb7dd12df6cd28d7c06cb01185fbd53de91c6c",
+        "bytes": 1332
+      },
+      {
+        "path": "frames/ripples_026.png",
+        "sha256": "0649a663c1339dd82e0cfcf57ede912eef6caca0be595da1d9c28bc4a11b7623",
+        "bytes": 1281
+      },
+      {
+        "path": "frames/ripples_027.png",
+        "sha256": "ff23a43a62287726ebcc3ea2fce33a44894dd2342f8507f33f6d8e718dee031e",
+        "bytes": 1194
+      },
+      {
+        "path": "frames/ripples_028.png",
+        "sha256": "deafc8448d63afbfbe13cefb06602bd3c4b036979b9e190fbf5d0585e2fb05a9",
+        "bytes": 1208
+      },
+      {
+        "path": "frames/ripples_029.png",
+        "sha256": "4eb3bace9b0fce006d6704ce223285ea6e8f9e88a2eb9b757e254f96c02325e3",
+        "bytes": 1177
+      },
+      {
+        "path": "frames/ripples_030.png",
+        "sha256": "e5180461efb81af42a80e61daabd1423519f98d3a83741154cddb1ed49501c98",
+        "bytes": 1255
+      },
+      {
+        "path": "frames/ripples_031.png",
+        "sha256": "54dd5148160aa08f7657b13dea2ac9ea51cd1bc70e033debca066949b9563137",
+        "bytes": 1305
+      },
+      {
+        "path": "frames/ripples_032.png",
+        "sha256": "01742b210bba4adcb313f97a6a0c0b415b1bec5a29e0561c58798d75cc4894b5",
+        "bytes": 1333
+      },
+      {
+        "path": "frames/ripples_033.png",
+        "sha256": "0dcbc2b3edd12e517d172d6766d3520da029b438ed6db40f511eb4eece668373",
+        "bytes": 1431
+      },
+      {
+        "path": "frames/ripples_034.png",
+        "sha256": "ac54b667f0dba925604cb64ca3822357f27953854c1857614b2cb8040cfbcbef",
+        "bytes": 1407
+      },
+      {
+        "path": "frames/ripples_035.png",
+        "sha256": "589d60564efe4a9e9898e4cb526f7f00e5988f8bff0d60125beb494e823109af",
+        "bytes": 1416
+      },
+      {
+        "path": "frames/ripples_036.png",
+        "sha256": "632adf40f64910d01fbfed646305b5f164bef6915e41af40f03b5f329ea255b6",
+        "bytes": 1430
+      },
+      {
+        "path": "frames/ripples_037.png",
+        "sha256": "d43ec7ebc11cb700cdced65a0b5701574b35ccf10f39e54a98d2d48cbdc0cf0c",
+        "bytes": 1443
+      },
+      {
+        "path": "frames/ripples_038.png",
+        "sha256": "ac52dc0bd987e208a54c693b4c61c2bce861c17cadc1948cea6e72503210f32a",
+        "bytes": 1422
+      },
+      {
+        "path": "frames/ripples_039.png",
+        "sha256": "d6e644ac308b79834f2f587e0022846542fbe201c4f1b47b3ba60fda6e64857f",
+        "bytes": 1413
+      },
+      {
+        "path": "frames/ripples_040.png",
+        "sha256": "e1d31963d0b8293fd3e096d2b9c75ea88b12ec420daef1e60eb243473a0667c7",
+        "bytes": 1355
+      },
+      {
+        "path": "frames/ripples_041.png",
+        "sha256": "8d637abb8ba85a8d63f67c1d6533170b0c72fd4034e4fe3f4a65653fed30f9ed",
+        "bytes": 1296
+      },
+      {
+        "path": "frames/ripples_042.png",
+        "sha256": "d1ab9f7cda30d01d9687ca84b522b078a2bc274b01870c29f00b4e037c10129a",
+        "bytes": 1257
+      },
+      {
+        "path": "frames/ripples_043.png",
+        "sha256": "8b217a0e4a1f8249a7105ff96e97b11935fbc07cbef9abb2c1a32dec4e2ab93e",
+        "bytes": 1246
+      },
+      {
+        "path": "frames/ripples_044.png",
+        "sha256": "0e80af0ae37bb1442eabd2e8935ed3d28b3fdeae07b012954e55661ea445c1a5",
+        "bytes": 1151
+      },
+      {
+        "path": "frames/ripples_045.png",
+        "sha256": "5526a1461b3b1b2635b697775b078c55baccf54d714df1e8749373a447f6c62b",
+        "bytes": 1245
+      },
+      {
+        "path": "frames/ripples_046.png",
+        "sha256": "fef62af86efc3d84a631865c72ceb9255e87fa8d6f03825591669f75d86b2a3e",
+        "bytes": 1272
+      },
+      {
+        "path": "frames/ripples_047.png",
+        "sha256": "430ad7769afa7763ac98a0e6aee9d4fccbc7745115b404729688dc1e6d3047c0",
+        "bytes": 1310
+      },
+      {
+        "path": "frames/ripples_048.png",
+        "sha256": "4174ad95425db444defdb9784fbafa30d6b00315697f7e87442bcf79930bd676",
+        "bytes": 1375
+      },
+      {
+        "path": "frames/ripples_049.png",
+        "sha256": "31dad7354e1254e25f81ffd9fecaa6ad57c7cf5c95a405fd62a79ca905ebf7f0",
+        "bytes": 1407
+      },
+      {
+        "path": "frames/ripples_050.png",
+        "sha256": "734014393c07b07bb7eb6822dc738001e3b39b54a1f7ba5445b4f110e967867c",
+        "bytes": 1448
+      },
+      {
+        "path": "frames/ripples_051.png",
+        "sha256": "2437646dd2a234b78af7a1aaa75f6c40b63ce548c3805d05ebbf8a8730d341a9",
+        "bytes": 1380
+      },
+      {
+        "path": "frames/ripples_052.png",
+        "sha256": "d84c9683d0fd6ab51acdd7c01ed9106e5a6baa8fae74b7c0549b4ca51d2556a1",
+        "bytes": 1445
+      },
+      {
+        "path": "frames/ripples_053.png",
+        "sha256": "a1c3c875a3d093e0c42930da0e7423e5e81803ed5ace25f57ae64f658b2bcdff",
+        "bytes": 1460
+      },
+      {
+        "path": "frames/ripples_054.png",
+        "sha256": "71054053a01597bd286930044699181a936bde65031e538f66c4e0840408388b",
+        "bytes": 1398
+      },
+      {
+        "path": "frames/ripples_055.png",
+        "sha256": "5349bb9524fe75272afa395ba7e5dee94031d2fb26ff9d252a26c436796123fe",
+        "bytes": 1326
+      },
+      {
+        "path": "frames/ripples_056.png",
+        "sha256": "5e97dd14b73c45752f2ba9d78c40d9a1992e09f6817dd6ee4e9d3b1c6234f6f7",
+        "bytes": 1299
+      },
+      {
+        "path": "frames/ripples_057.png",
+        "sha256": "b9be6c256206763fe11ae8c0f8e97b5bba236564c13c7444ed0c13ab59ea7eea",
+        "bytes": 1196
+      },
+      {
+        "path": "frames/ripples_058.png",
+        "sha256": "e0c4919d23d31b7462c0b1398db6bb6eed6394255ddcb7361ac861dfa77c6e50",
+        "bytes": 1220
+      },
+      {
+        "path": "frames/ripples_059.png",
+        "sha256": "a28dc1c0fe4889670885a0f1b501f2e643fc6b4de004257f049ff95a7462f07a",
+        "bytes": 1240
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "0d6eda0432eb7760ff6241f29a0adc7b44184565d2e227f372c66f7164293fbd",
+        "bytes": 51403
+      },
+      {
+        "path": "sheet.json",
+        "sha256": "0c5f4e029b36638c93d67cd0312ac0e4dbd0abbddcbfab5413467198684045e5",
+        "bytes": 23292
+      },
+      {
+        "path": "preview.gif",
+        "sha256": "b81f31438fca4f39561da857bb9f9782a4480a0c824dc89076feff193113e0cc",
+        "bytes": 113919
+      },
+      {
+        "path": "CREDITS.txt",
+        "sha256": "2a36ac17fdfa8b73f84b50b99e82ebcce25f4d4b7ab98cf0d0d06e2bfc1775ec",
+        "bytes": 2281
+      }
+    ],
+    "tool": {
+      "name": "fx_pixelfx",
+      "version": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "svg_render.py",
+  "spec_sha256": "c488f40d195d117832761a2c28c0bd6439fdc7a9dd92907ec03d8c4098414aa0",
+  "renderer": {
+    "backend": "resvg_py",
+    "name": "resvg-py",
+    "version": "0.5.0",
+    "engine": "resvg 0.48.1",
+    "zoom": 1,
+    "size": [
+      384,
+      256
+    ]
+  },
+  "palette": {
+    "colors": {
+      "sand": "#f4ead5",
+      "sand2": "#f4ead5",
+      "sand3": "#d8c6a4",
+      "plaza": "#ede0c4",
+      "tile": "#c9553a",
+      "tile2": "#f4ead5",
+      "tile3": "#8e3829",
+      "water": "#2b7b7a",
+      "water2": "#f4ead5",
+      "shade": "#c9b694",
+      "outline": "#1b1714",
+      "cloth": "#1b1714",
+      "cloth2": "#c9553a",
+      "indigo": "#1b1714",
+      "linen": "#f4ead5",
+      "skin": "#f4ead5",
+      "hair": "#1b1714",
+      "pigeon": "#f4ead5",
+      "copper": "#c9553a",
+      "jar": "#c9553a",
+      "hatch": "#1b1714",
+      "highlight": "#f4ead5"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/sample.svg",
+      "sha256": "7a473d27f2e6ac75d88aa7e80a70e9beafa87f176d2a6af825503351736c4ee8",
+      "bytes": 17784
+    },
+    {
+      "path": "base/sample.png",
+      "sha256": "1933e0778b8a2076c04392aca9fc35a770a13dcb26fe5e952ecab8915d0a09a3",
+      "bytes": 3297
+    },
+    {
+      "path": "base/sample@3x.png",
+      "sha256": "d633eec1cc75c4eb4ec18ed091744c12a7a055ab95bfdea3fa509b173bbbb80e",
+      "bytes": 8848
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "svg_render.py render: every variant's compiled SVG passed codeart_core.lint_portable_svg (pixel profile) before rasterizing; every 1x PNG was read back and measured with codeart_core.qa_pixels (alpha census, exact palette lookup), and the @Nx copies are integer nearest upscales of it",
+    "notProven": [
+      "Appearance, readability and appeal; look at the PNGs at game size.",
+      "Agreement with other renderers on this machine; run svg_render.py doctor (renders are bit-exact only for the recorded renderer version).",
+      "That the art matches the brief and the intent of the SVG."
+    ],
+    "checks": [
+      {
+        "id": "lint",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "profile": "pixel"
+      },
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../sample.svg",
+        "sha256": "c488f40d195d117832761a2c28c0bd6439fdc7a9dd92907ec03d8c4098414aa0",
+        "bytes": 17091
+      },
+      {
+        "path": "../palette.json",
+        "sha256": "8419349b8332c1899a5f53e89d570012aabe00658f225e5e4fa29524d12563b2",
+        "bytes": 503
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/sample.svg",
+        "sha256": "7a473d27f2e6ac75d88aa7e80a70e9beafa87f176d2a6af825503351736c4ee8",
+        "bytes": 17784
+      },
+      {
+        "path": "base/sample.png",
+        "sha256": "1933e0778b8a2076c04392aca9fc35a770a13dcb26fe5e952ecab8915d0a09a3",
+        "bytes": 3297
+      },
+      {
+        "path": "base/sample@3x.png",
+        "sha256": "d633eec1cc75c4eb4ec18ed091744c12a7a055ab95bfdea3fa509b173bbbb80e",
+        "bytes": 8848
+      }
+    ],
+    "tool": {
+      "name": "svg_render.py render",
+      "version": "1.0.0"
+    }
+  },
+  "svg": {
+    "mode": "crisp",
+    "profile": "pixel",
+    "zoom": 3,
+    "canvas": [
+      384,
+      256
+    ],
+    "anchor_px": null,
+    "palette_source": "file",
+    "variants": {
+      "base": "base"
+    },
+    "images": [
+      {
+        "variant": "base",
+        "file": "base/sample.png",
+        "scale": 1,
+        "size": [
+          384,
+          256
+        ],
+        "anchor_px": null,
+        "visible": 98304,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7
+      },
+      {
+        "variant": "base",
+        "file": "base/sample@3x.png",
+        "scale": 3,
+        "size": [
+          1152,
+          768
+        ],
+        "anchor_px": null,
+        "from": "base/sample.png",
+        "method": "integer nearest"
+      }
+    ]
+  }
+}

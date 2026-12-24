@@ -1,0 +1,252 @@
+{
+  "schema": "generate2dmedia.doctor.v1",
+  "tool": {
+    "name": "forge_doctor",
+    "version": "1.0.0"
+  },
+  "createdAt": "2026-12-24T20:53:54.302Z",
+  "overall": "OK",
+  "host": {
+    "declared": true,
+    "tools": [
+      "image_gen"
+    ],
+    "unrecognised": []
+  },
+  "checks": [
+    {
+      "id": "python.version",
+      "status": "OK",
+      "detail": "Python 3.12.3 at ~/chat/2026-12-25/session-920ed267-154e-41e6-a19a-6facce0da0ae/.venv/bin/python"
+    },
+    {
+      "id": "deps.numpy",
+      "status": "OK",
+      "detail": "2.5.5"
+    },
+    {
+      "id": "deps.Pillow",
+      "status": "OK",
+      "detail": "10.2.0"
+    },
+    {
+      "id": "deps.scipy",
+      "status": "OK",
+      "detail": "1.18.1"
+    },
+    {
+      "id": "deps.resvg-py",
+      "status": "OK",
+      "detail": "0.5.0"
+    },
+    {
+      "id": "encoding.stdout",
+      "status": "OK",
+      "detail": "stdout=utf-8"
+    },
+    {
+      "id": "skills.present",
+      "status": "OK",
+      "detail": "~/.agents/skills: all 5 skills"
+    },
+    {
+      "id": "skills.vendored",
+      "status": "OK",
+      "detail": "vendored shared files agree across skills"
+    },
+    {
+      "id": "skills.install",
+      "status": "OK",
+      "detail": "231 files match the install manifest (source 5375f7d274ac)"
+    },
+    {
+      "id": "ffmpeg",
+      "status": "OK",
+      "detail": "6.1.1-3ubuntu5 at /usr/bin/ffmpeg"
+    },
+    {
+      "id": "media.host-tools",
+      "status": "OK",
+      "detail": "declared: image_gen"
+    },
+    {
+      "id": "media.config",
+      "status": "OK",
+      "detail": "no user config file at ~/.config/agent-sprite-forge/config.json (optional: API keys may also come from the environment)"
+    },
+    {
+      "id": "media.api.openai",
+      "status": "MISSING",
+      "detail": "OPENAI_API_KEY is not configured",
+      "remedy": "optional: set OPENAI_API_KEY in the environment or in the user config file to make the OpenAI API an image route (GPT Image)"
+    },
+    {
+      "id": "media.api.gemini",
+      "status": "MISSING",
+      "detail": "GOOGLE_API_KEY or GEMINI_API_KEY is not configured",
+      "remedy": "optional: set GOOGLE_API_KEY or GEMINI_API_KEY in the environment or in the user config file to make the Google Gemini API an image route (Gemini image models)"
+    },
+    {
+      "id": "media.api.xai",
+      "status": "MISSING",
+      "detail": "XAI_API_KEY is not configured",
+      "remedy": "optional: set XAI_API_KEY in the environment or in the user config file to make the xAI API an image and video route (Grok Imagine)"
+    },
+    {
+      "id": "media.api.byteplus",
+      "status": "MISSING",
+      "detail": "ARK_API_KEY is not configured",
+      "remedy": "optional: set ARK_API_KEY in the environment or in the user config file to make the BytePlus ModelArk API an image and video route (Seedream, Seedance)"
+    },
+    {
+      "id": "media.api.fal",
+      "status": "MISSING",
+      "detail": "FAL_KEY is not configured",
+      "remedy": "optional: set FAL_KEY in the environment or in the user config file to make the fal.ai API a reference-edit and video route (Kling, Veo, Luma, MiniMax, Wan, Vidu, LTX)"
+    },
+    {
+      "id": "cli.codex",
+      "status": "MISSING",
+      "detail": "Codex CLI not found on PATH",
+      "remedy": "optional: install the Codex CLI and sign in, then verify a route"
+    },
+    {
+      "id": "cli.agy",
+      "status": "MISSING",
+      "detail": "Antigravity CLI not found on PATH",
+      "remedy": "optional: install the Antigravity CLI and open agy once in your own terminal to sign in, then verify a route"
+    },
+    {
+      "id": "cli.grok",
+      "status": "MISSING",
+      "detail": "Grok Build CLI not found on PATH or in $GROK_HOME/bin",
+      "remedy": "optional: install the Grok Build CLI and sign in, then verify a route"
+    }
+  ],
+  "cli": {},
+  "apiKeys": {
+    "openai": false,
+    "gemini": false,
+    "xai": false,
+    "byteplus": false,
+    "fal": false
+  },
+  "providers": {
+    "openai": {
+      "label": "OpenAI API",
+      "configured": false,
+      "keyEnv": [
+        "OPENAI_API_KEY"
+      ],
+      "source": null,
+      "variable": null,
+      "kinds": [
+        "image"
+      ]
+    },
+    "gemini": {
+      "label": "Google Gemini API",
+      "configured": false,
+      "keyEnv": [
+        "GOOGLE_API_KEY",
+        "GEMINI_API_KEY"
+      ],
+      "source": null,
+      "variable": null,
+      "kinds": [
+        "image"
+      ]
+    },
+    "xai": {
+      "label": "xAI API",
+      "configured": false,
+      "keyEnv": [
+        "XAI_API_KEY"
+      ],
+      "source": null,
+      "variable": null,
+      "kinds": [
+        "image",
+        "video"
+      ]
+    },
+    "byteplus": {
+      "label": "BytePlus ModelArk API",
+      "configured": false,
+      "keyEnv": [
+        "ARK_API_KEY"
+      ],
+      "source": null,
+      "variable": null,
+      "kinds": [
+        "image",
+        "video"
+      ]
+    },
+    "fal": {
+      "label": "fal.ai API",
+      "configured": false,
+      "keyEnv": [
+        "FAL_KEY"
+      ],
+      "source": null,
+      "variable": null,
+      "kinds": [
+        "image",
+        "video"
+      ]
+    }
+  },
+  "providerPreference": {},
+  "routes": {
+    "image": {
+      "route": "host_image",
+      "status": "ready",
+      "detail": "the calling agent's own media tool",
+      "options": [
+        {
+          "route": "host_image",
+          "status": "ready",
+          "detail": "the calling agent's own media tool",
+          "consent": "host"
+        }
+      ]
+    },
+    "image_edit": {
+      "route": "none",
+      "status": "none",
+      "detail": "no reference-edit route: describe the edit and report the missing capability",
+      "options": []
+    },
+    "video": {
+      "route": "none",
+      "status": "none",
+      "detail": "no video generation route: write a motion brief and report the missing capability (supplied clips can still be processed)",
+      "options": []
+    },
+    "clip": {
+      "route": "ffmpeg",
+      "status": "ready",
+      "detail": "supplied clips decode and encode with ffmpeg 6.1.1-3ubuntu5"
+    },
+    "code_art": {
+      "route": "codeart2d",
+      "status": "fallback",
+      "detail": "explicit-only last resort: only when the user asks for code-drawn art or no image or video route exists; codeart2d PixelSpec and SVG (resvg-py)"
+    }
+  },
+  "routeOrder": {
+    "image": [
+      "host_image",
+      "codeart2d"
+    ],
+    "image_edit": [
+      "codeart2d"
+    ],
+    "video": [
+      "codeart2d"
+    ]
+  },
+  "proofs": {},
+  "elapsedMs": 153
+}

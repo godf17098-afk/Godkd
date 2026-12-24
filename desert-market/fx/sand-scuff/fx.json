@@ -1,0 +1,574 @@
+{
+  "schema": "generate2dsprite.pixelfx.v1",
+  "tool": {
+    "name": "fx_pixelfx",
+    "version": "1.0.0"
+  },
+  "artSource": "code-drawn by pixelfx (third-party code-driven pixel-art effects, MIT)",
+  "pixelfx": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "remote": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "dirty": false,
+    "version": "0.3.1",
+    "license": "MIT",
+    "copyright": [
+      "Copyright (c) 2026 Patch",
+      "Copyright (c) 2026 Hugo Duprez"
+    ]
+  },
+  "credits": "CREDITS.txt (pixelfx LICENSE and NOTICE.md; ship it with the frames)",
+  "effect": {
+    "id": "status/haste",
+    "name": "Haste",
+    "loop": true,
+    "fps": 30.0,
+    "frames": 36,
+    "frameSize": [
+      100,
+      56
+    ],
+    "pivot": [
+      64,
+      48
+    ],
+    "act": {
+      "windup": 0,
+      "recovery": 0,
+      "onBody": true,
+      "targets": [],
+      "hits": [],
+      "poses": [
+        {
+          "t": 0,
+          "how": "smooth",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": 12,
+            "ffy": -5,
+            "fbx": -10,
+            "fby": -8,
+            "toeB": true,
+            "fx": -7,
+            "fy": -19,
+            "bx": 12,
+            "by": -27
+          }
+        },
+        {
+          "t": 0.1,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 1,
+            "ffx": 4,
+            "ffy": -8,
+            "fbx": -1,
+            "fby": -5,
+            "fx": 3,
+            "fy": -18,
+            "bx": 5,
+            "by": -19
+          }
+        },
+        {
+          "t": 0.2,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": -10,
+            "ffy": -8,
+            "toeF": true,
+            "fbx": 12,
+            "fby": -5,
+            "fx": 14,
+            "fy": -27,
+            "bx": -5,
+            "by": -19
+          }
+        },
+        {
+          "t": 0.3,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 1,
+            "ffx": -1,
+            "ffy": -5,
+            "fbx": 4,
+            "fby": -8,
+            "fx": 5,
+            "fy": -19,
+            "bx": 3,
+            "by": -18
+          }
+        },
+        {
+          "t": 0.4,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": 12,
+            "ffy": -5,
+            "fbx": -10,
+            "fby": -8,
+            "toeB": true,
+            "fx": -7,
+            "fy": -19,
+            "bx": 12,
+            "by": -27
+          }
+        },
+        {
+          "t": 0.5,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 1,
+            "ffx": 4,
+            "ffy": -8,
+            "fbx": -1,
+            "fby": -5,
+            "fx": 3,
+            "fy": -18,
+            "bx": 5,
+            "by": -19
+          }
+        },
+        {
+          "t": 0.6,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": -10,
+            "ffy": -8,
+            "toeF": true,
+            "fbx": 12,
+            "fby": -5,
+            "fx": 14,
+            "fy": -27,
+            "bx": -5,
+            "by": -19
+          }
+        },
+        {
+          "t": 0.7,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 1,
+            "ffx": -1,
+            "ffy": -5,
+            "fbx": 4,
+            "fby": -8,
+            "fx": 5,
+            "fy": -19,
+            "bx": 3,
+            "by": -18
+          }
+        },
+        {
+          "t": 0.8,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": 12,
+            "ffy": -5,
+            "fbx": -10,
+            "fby": -8,
+            "toeB": true,
+            "fx": -7,
+            "fy": -19,
+            "bx": 12,
+            "by": -27
+          }
+        },
+        {
+          "t": 0.9,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 1,
+            "ffx": 4,
+            "ffy": -8,
+            "fbx": -1,
+            "fby": -5,
+            "fx": 3,
+            "fy": -18,
+            "bx": 5,
+            "by": -19
+          }
+        },
+        {
+          "t": 1,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": -10,
+            "ffy": -8,
+            "toeF": true,
+            "fbx": 12,
+            "fby": -5,
+            "fx": 14,
+            "fy": -27,
+            "bx": -5,
+            "by": -19
+          }
+        },
+        {
+          "t": 1.1,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 1,
+            "ffx": -1,
+            "ffy": -5,
+            "fbx": 4,
+            "fby": -8,
+            "fx": 5,
+            "fy": -19,
+            "bx": 3,
+            "by": -18
+          }
+        },
+        {
+          "t": 1.2,
+          "how": "snap",
+          "pose": {
+            "turn": 0.25,
+            "lean": 4,
+            "crouch": 3,
+            "ffx": 12,
+            "ffy": -5,
+            "fbx": -10,
+            "fby": -8,
+            "toeB": true,
+            "fx": -7,
+            "fy": -19,
+            "bx": 12,
+            "by": -27
+          }
+        }
+      ]
+    }
+  },
+  "options": {
+    "palette": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ]
+  },
+  "seed": null,
+  "actor": false,
+  "recolour": {
+    "ramp": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ],
+    "snap": {
+      "path": "../../styles/finegrain/palette.json",
+      "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+      "bytes": 503,
+      "colors": 22
+    }
+  },
+  "alpha": "binary",
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "pivot": [
+      64,
+      48
+    ],
+    "note": "pivot is the effect's origin in frame px (pixelfx meta.origin): place it on the caster's hand, the target or the floor point the effect is drawn around"
+  },
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "fx_pixelfx v1: pixelfx tools/render.mjs --sheet --no-actor --bg none (the effect alone on transparency), sliced by its Aseprite JSON, optional binary alpha and nearest-colour snap (luminance-weighted RGB), re-packed",
+    "notProven": [
+      "That the effect reads at the game's scale and against its backgrounds (look at preview.gif and in the game).",
+      "Timing against the character's action (pivot and hit frames are the effect's own; place it in the game).",
+      "That the license notice reaches the player-facing credits: CREDITS.txt must ship with the frames."
+    ],
+    "checks": [
+      {
+        "id": "frames",
+        "status": "pass",
+        "value": 36,
+        "threshold": 36
+      },
+      {
+        "id": "not-empty",
+        "status": "pass",
+        "value": 606,
+        "threshold": 1
+      },
+      {
+        "id": "edge-contact",
+        "status": "pass",
+        "value": [],
+        "threshold": [],
+        "note": "frames with visible pixels on the canvas border (a cut glow shows as a box)"
+      },
+      {
+        "id": "colours",
+        "status": "skipped",
+        "value": 13,
+        "threshold": null,
+        "note": "distinct colours over every frame (a measurement, not a gate)"
+      },
+      {
+        "id": "alpha-levels",
+        "status": "skipped",
+        "value": 2,
+        "threshold": null,
+        "note": "2 = binary alpha (the default); more = --alpha keep: soft, near-black glow edges"
+      },
+      {
+        "id": "palette-fit",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../styles/finegrain/palette.json",
+        "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+        "bytes": 503
+      }
+    ],
+    "outputs": [
+      {
+        "path": "frames/haste_000.png",
+        "sha256": "322f9a7f4efa3cc3127643512f0cf9bb042c98f2649492f7a9a7869b6bb00ea7",
+        "bytes": 1102
+      },
+      {
+        "path": "frames/haste_001.png",
+        "sha256": "9a834e14e9e1e0b612db5c241ac60be24e544db1c88c1b8d4e2765cc92104ba3",
+        "bytes": 1120
+      },
+      {
+        "path": "frames/haste_002.png",
+        "sha256": "6039c26ec5991d35c356e4545b9c0016da94df8292943552f4f25b3933f4059d",
+        "bytes": 1134
+      },
+      {
+        "path": "frames/haste_003.png",
+        "sha256": "34e9247fd00ad17381280a7610bd0349d539cdd09f175036fca05efd7f275897",
+        "bytes": 1122
+      },
+      {
+        "path": "frames/haste_004.png",
+        "sha256": "ae1c8722495bd3584bab17e59d832ebd58cc3e264bc3780f58f73e75ad210fb3",
+        "bytes": 1085
+      },
+      {
+        "path": "frames/haste_005.png",
+        "sha256": "abb20aa134f79d0f9c3c9ba295ea3feb27cf7512837c32ea2c9a270ad2f2d63b",
+        "bytes": 1054
+      },
+      {
+        "path": "frames/haste_006.png",
+        "sha256": "cee59c8d4ffb48a7cab83f2fed0d74467dddc34290bb7b0682b2f9b57fcc75fe",
+        "bytes": 1046
+      },
+      {
+        "path": "frames/haste_007.png",
+        "sha256": "f4ae5c154c35cd57a1c0c165caf7e3fdf95d2b94d8dc4e67d8c9b47547c7d7b1",
+        "bytes": 1079
+      },
+      {
+        "path": "frames/haste_008.png",
+        "sha256": "97cf92f216ed7db4458e41889066da0fbb417fd85fd86bfd9ab5f7af2732c39b",
+        "bytes": 1103
+      },
+      {
+        "path": "frames/haste_009.png",
+        "sha256": "3ea051704d6f21e21152aa096ed7620a9789695e88d22bbd863668a25a48d79e",
+        "bytes": 1099
+      },
+      {
+        "path": "frames/haste_010.png",
+        "sha256": "32139f2deceb0621d30a8aff92d131f9aeae89864160e78c7870b652d6ac3ef4",
+        "bytes": 1137
+      },
+      {
+        "path": "frames/haste_011.png",
+        "sha256": "757d7dd288176b6b9a85ce7307e0073976551934a3ba290fbebbfe7c04c3d9d7",
+        "bytes": 1122
+      },
+      {
+        "path": "frames/haste_012.png",
+        "sha256": "8cdbeff8fff2310d21bf2e906a2558d8b90d2a218ff6b03a7493cdecfe803e2d",
+        "bytes": 1135
+      },
+      {
+        "path": "frames/haste_013.png",
+        "sha256": "7455c55df53c4fdae4e602a8f707d50329246ceab6579d847011d39b8cee9739",
+        "bytes": 1087
+      },
+      {
+        "path": "frames/haste_014.png",
+        "sha256": "453f0108fc99e80059e5a9f9cc71833c787e667517ad60f4db35df7f17e6ccd6",
+        "bytes": 1130
+      },
+      {
+        "path": "frames/haste_015.png",
+        "sha256": "0748d046b9d2d9dc51ac44d8eb0d4e1ba52459b74dd918e561b526396551cf26",
+        "bytes": 1106
+      },
+      {
+        "path": "frames/haste_016.png",
+        "sha256": "ddbeb3cd0af76917397be172c87ace5d01fc4da216aba9d74191eacadeffbaf0",
+        "bytes": 1122
+      },
+      {
+        "path": "frames/haste_017.png",
+        "sha256": "e20d794691843d8a329d0c92b1e4e0ec063d74cd0b9db7857966f9705242efbf",
+        "bytes": 1169
+      },
+      {
+        "path": "frames/haste_018.png",
+        "sha256": "8154b98527c5d1f2f8fe4b6a93fe3de212eb728507eab5dabc6fbe5de6f98d1f",
+        "bytes": 1227
+      },
+      {
+        "path": "frames/haste_019.png",
+        "sha256": "7939b2efae8b2576f2815940ff72bf10b450a421b961e4818dcca7a4048d8aff",
+        "bytes": 1163
+      },
+      {
+        "path": "frames/haste_020.png",
+        "sha256": "497e3a6093ee0e5cbb3f3b3703bae110ba41b0adc4cc2437feaf36fc917af6e7",
+        "bytes": 1164
+      },
+      {
+        "path": "frames/haste_021.png",
+        "sha256": "3cc0d854e1b2728792b90f6f63c525634fbcdd75b29c0cddb66f7792e7111084",
+        "bytes": 1211
+      },
+      {
+        "path": "frames/haste_022.png",
+        "sha256": "cb048d227451a5706ca30200dd62c362c86de327a9254942597edb40d7741015",
+        "bytes": 1211
+      },
+      {
+        "path": "frames/haste_023.png",
+        "sha256": "635040d500853bed8638b3f125862abab173362eeaa462dd134ea04f62895643",
+        "bytes": 1165
+      },
+      {
+        "path": "frames/haste_024.png",
+        "sha256": "8a8526529ac75326619f08d4c25516596b47447eabdd0911ea97769933cb9776",
+        "bytes": 1179
+      },
+      {
+        "path": "frames/haste_025.png",
+        "sha256": "bc79d479d017cc8c24b9ba27ea607423253f569cfbc74d0f2db324595e0b8187",
+        "bytes": 1184
+      },
+      {
+        "path": "frames/haste_026.png",
+        "sha256": "d1ee4e1bf32e4c7c8b7db4498baa732b90fe3d158e86d9947c9f04c431446a12",
+        "bytes": 1192
+      },
+      {
+        "path": "frames/haste_027.png",
+        "sha256": "d936533c3c0834088d823aba00de225ee9ba8a3937d6d6e99268ef1033011646",
+        "bytes": 1132
+      },
+      {
+        "path": "frames/haste_028.png",
+        "sha256": "0a47eaa87187aa2dc0703fa4b083d2932bb03fe38790639736598c1eaad091c1",
+        "bytes": 1182
+      },
+      {
+        "path": "frames/haste_029.png",
+        "sha256": "9001d87838d34b9a22a9c7e40f9a3869b8964524be4bd1900c2c4d2720b92d9c",
+        "bytes": 1221
+      },
+      {
+        "path": "frames/haste_030.png",
+        "sha256": "9b49918233a46fcce6bca06b7870e57ab361e3d7d7c062eb5f7916e888c918fe",
+        "bytes": 1111
+      },
+      {
+        "path": "frames/haste_031.png",
+        "sha256": "39289379c25a3bf84346ff1f9c0dcabc1177178cad1e3fc8b456a96144fc25e5",
+        "bytes": 1118
+      },
+      {
+        "path": "frames/haste_032.png",
+        "sha256": "f98267a04b5d12ce5f277a28a280d7aa395e2265a56ac585cdfc49f6d7c62e63",
+        "bytes": 1148
+      },
+      {
+        "path": "frames/haste_033.png",
+        "sha256": "df6632d57f6e3e758eef0e7746e7ef39701330f4fac423574de788b65b135b56",
+        "bytes": 1188
+      },
+      {
+        "path": "frames/haste_034.png",
+        "sha256": "274808751d802361525e3091c0cb4466be859691c3e08dce5c26cd40ef6b0592",
+        "bytes": 1150
+      },
+      {
+        "path": "frames/haste_035.png",
+        "sha256": "8c95c97c9f4f4774b2e21ec7552adb3d7c28d681824edf4ea16a93aa4f668ea1",
+        "bytes": 1149
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "e85aff8bdffe8502fa0653cb8c7c85365ba66fab90c78964abe9fea898de7a6f",
+        "bytes": 26024
+      },
+      {
+        "path": "sheet.json",
+        "sha256": "7a6ef64e1a1d181f652d9c6d0e29a44787196fcaf1b1ecc5784cf9a69ee18911",
+        "bytes": 19528
+      },
+      {
+        "path": "preview.gif",
+        "sha256": "33d89499e4324096a37614fb5bcc36ceecd6597995d8d61b7ef545075a4876f5",
+        "bytes": 62910
+      },
+      {
+        "path": "CREDITS.txt",
+        "sha256": "85ee2547b73e4fd4e227dab22ee55756afe9a1106b9024c56ca76b3eaddb7470",
+        "bytes": 2278
+      }
+    ],
+    "tool": {
+      "name": "fx_pixelfx",
+      "version": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.venv/
+agent-sprite-forge/
+pixelfx/
+.forge/
+__pycache__/
+*.pyc

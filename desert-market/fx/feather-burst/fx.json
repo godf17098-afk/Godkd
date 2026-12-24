@@ -1,0 +1,613 @@
+{
+  "schema": "generate2dsprite.pixelfx.v1",
+  "tool": {
+    "name": "fx_pixelfx",
+    "version": "1.0.0"
+  },
+  "artSource": "code-drawn by pixelfx (third-party code-driven pixel-art effects, MIT)",
+  "pixelfx": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "remote": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "dirty": false,
+    "version": "0.3.1",
+    "license": "MIT",
+    "copyright": [
+      "Copyright (c) 2026 Patch",
+      "Copyright (c) 2026 Hugo Duprez"
+    ]
+  },
+  "credits": "CREDITS.txt (pixelfx LICENSE and NOTICE.md; ship it with the frames)",
+  "effect": {
+    "id": "holy/feather-burst",
+    "name": "Feather burst",
+    "loop": false,
+    "fps": 30.0,
+    "frames": 91,
+    "frameSize": [
+      160,
+      160
+    ],
+    "pivot": [
+      80,
+      60
+    ],
+    "act": null
+  },
+  "options": {
+    "palette": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ]
+  },
+  "seed": null,
+  "actor": false,
+  "recolour": {
+    "ramp": [
+      "#3b2a22",
+      "#8c623d",
+      "#d8be8e",
+      "#f0c98f",
+      "#ffe8a8",
+      "#fff6dc"
+    ],
+    "snap": {
+      "path": "../../styles/finegrain/palette.json",
+      "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+      "bytes": 503,
+      "colors": 22
+    }
+  },
+  "alpha": "binary",
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "pivot": [
+      80,
+      60
+    ],
+    "note": "pivot is the effect's origin in frame px (pixelfx meta.origin): place it on the caster's hand, the target or the floor point the effect is drawn around"
+  },
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "fx_pixelfx v1: pixelfx tools/render.mjs --sheet --no-actor --bg none (the effect alone on transparency), sliced by its Aseprite JSON, optional binary alpha and nearest-colour snap (luminance-weighted RGB), re-packed",
+    "notProven": [
+      "That the effect reads at the game's scale and against its backgrounds (look at preview.gif and in the game).",
+      "Timing against the character's action (pivot and hit frames are the effect's own; place it in the game).",
+      "That the license notice reaches the player-facing credits: CREDITS.txt must ship with the frames."
+    ],
+    "checks": [
+      {
+        "id": "frames",
+        "status": "pass",
+        "value": 91,
+        "threshold": 91
+      },
+      {
+        "id": "not-empty",
+        "status": "pass",
+        "value": 1759,
+        "threshold": 1
+      },
+      {
+        "id": "edge-contact",
+        "status": "pass",
+        "value": [],
+        "threshold": [],
+        "note": "frames with visible pixels on the canvas border (a cut glow shows as a box)"
+      },
+      {
+        "id": "colours",
+        "status": "skipped",
+        "value": 16,
+        "threshold": null,
+        "note": "distinct colours over every frame (a measurement, not a gate)"
+      },
+      {
+        "id": "alpha-levels",
+        "status": "skipped",
+        "value": 2,
+        "threshold": null,
+        "note": "2 = binary alpha (the default); more = --alpha keep: soft, near-black glow edges"
+      },
+      {
+        "id": "palette-fit",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../styles/finegrain/palette.json",
+        "sha256": "eb882d19b6957775683617314448abaede8a66fb4f0df39fa843b0656bb64380",
+        "bytes": 503
+      }
+    ],
+    "outputs": [
+      {
+        "path": "frames/feather-burst_000.png",
+        "sha256": "c567b453daea534bf70f420cc979dbaa2eff5ac6bbcbfc179958eb87f221cb03",
+        "bytes": 966
+      },
+      {
+        "path": "frames/feather-burst_001.png",
+        "sha256": "038def3be16acea13407cfe1670c2dd604b487689b5548748cfddd74e67c5b6f",
+        "bytes": 703
+      },
+      {
+        "path": "frames/feather-burst_002.png",
+        "sha256": "a62aa33ed791bacc2d3f4af502078e02f91826cb8936dfc8d53d9eae6eaa530e",
+        "bytes": 1152
+      },
+      {
+        "path": "frames/feather-burst_003.png",
+        "sha256": "0bba1679f01434a414ddd249095abbd307edc927f8e932b82fae49a75d482b85",
+        "bytes": 1762
+      },
+      {
+        "path": "frames/feather-burst_004.png",
+        "sha256": "92e0f69eda4f1e7f89a6475c61e67a7072444dbef1e09d8388fdc58d4a56b87e",
+        "bytes": 1964
+      },
+      {
+        "path": "frames/feather-burst_005.png",
+        "sha256": "8424a77f5822b90250a5320cfc86a4dde68ca7ae33e58db3b09a564ad2935d42",
+        "bytes": 2285
+      },
+      {
+        "path": "frames/feather-burst_006.png",
+        "sha256": "5b4d3017575feaf5ea6f012fc9723366b65b4c91b903b0e19747f2d86fa7b92b",
+        "bytes": 2571
+      },
+      {
+        "path": "frames/feather-burst_007.png",
+        "sha256": "b5c56856094a287e9e77299151d9cdde6bd5c7b07b06cf19c2e3b67eb9c24bac",
+        "bytes": 2652
+      },
+      {
+        "path": "frames/feather-burst_008.png",
+        "sha256": "06c495d1f428c879ef37a7f1b9525a43797f254c1d8b84c18db61859ae306bfb",
+        "bytes": 2857
+      },
+      {
+        "path": "frames/feather-burst_009.png",
+        "sha256": "e36391f9107082b582172df11564bc785c9cbab4c171da39afe053447d8f4426",
+        "bytes": 3128
+      },
+      {
+        "path": "frames/feather-burst_010.png",
+        "sha256": "5ca24f13f54d5df99d23af274275aeacc1c7e0b7ecc50a1b2ad7e09c104387e0",
+        "bytes": 3271
+      },
+      {
+        "path": "frames/feather-burst_011.png",
+        "sha256": "48ae34787110e6a201861df42c201a3b8ec168fdbd6971a19210e6d398b14a5b",
+        "bytes": 3311
+      },
+      {
+        "path": "frames/feather-burst_012.png",
+        "sha256": "cb22e7586ac7b58ef0fe0ec198e95953e02f3d3092b4344b71d51a129f18c3fb",
+        "bytes": 3342
+      },
+      {
+        "path": "frames/feather-burst_013.png",
+        "sha256": "bd4647590be95bdcf831450f5e579c90d4727cb77b72d664fa300cd297953e9d",
+        "bytes": 3418
+      },
+      {
+        "path": "frames/feather-burst_014.png",
+        "sha256": "3ce1632a27da90ff34bad6faef06eb582c511298d6f0286248e2f96e4567ac5f",
+        "bytes": 3343
+      },
+      {
+        "path": "frames/feather-burst_015.png",
+        "sha256": "4f9383238c4ae5ac034081c16516ad64116cca5c71e0f1871b58c807892ff108",
+        "bytes": 3374
+      },
+      {
+        "path": "frames/feather-burst_016.png",
+        "sha256": "cb136251f4cee53dad59153fd7f0bccc9eb109925f30ad0c79a60e34f13e4dcb",
+        "bytes": 3274
+      },
+      {
+        "path": "frames/feather-burst_017.png",
+        "sha256": "be8512b42bb94f9268c098ce43576b5822b6da1658a67d1667994527dd205a40",
+        "bytes": 3117
+      },
+      {
+        "path": "frames/feather-burst_018.png",
+        "sha256": "31e27ced7dc2bb63d850d6165a4762c939514d1bf055cf75615f19f90fc943fd",
+        "bytes": 3093
+      },
+      {
+        "path": "frames/feather-burst_019.png",
+        "sha256": "7c95278a1d493e3e32ffc4ab987518a8f6ae0ad57128adde31abeedabc7ae881",
+        "bytes": 2838
+      },
+      {
+        "path": "frames/feather-burst_020.png",
+        "sha256": "3d13d61002e499c36204aacb7154675c7a6a53398422be68830540db5337673f",
+        "bytes": 2789
+      },
+      {
+        "path": "frames/feather-burst_021.png",
+        "sha256": "1224f02afe0edd56be002534cb8c36b68234b382f00959685a9b80e059ff6feb",
+        "bytes": 2710
+      },
+      {
+        "path": "frames/feather-burst_022.png",
+        "sha256": "3af9f3534323afe1ed7f39025b39f210adb2767414f1bc2bd49415d15da1d3e3",
+        "bytes": 2684
+      },
+      {
+        "path": "frames/feather-burst_023.png",
+        "sha256": "c3ff2802b6eca5043806a5e00c407a10781a21c9979c95ea2a3454ff643a58b1",
+        "bytes": 2620
+      },
+      {
+        "path": "frames/feather-burst_024.png",
+        "sha256": "dd654f9c494bd951d68d941dedc7f41affd8ec99f0b053df955dfacd33161537",
+        "bytes": 2668
+      },
+      {
+        "path": "frames/feather-burst_025.png",
+        "sha256": "6f729e367b75da47e8c6364b33039f0cb07ac815caf952897a5932ea3cf4fa89",
+        "bytes": 2585
+      },
+      {
+        "path": "frames/feather-burst_026.png",
+        "sha256": "ee407563155b5407200e5a3156bce3910ef1d4dae84e07e197d9e58475509ee8",
+        "bytes": 2636
+      },
+      {
+        "path": "frames/feather-burst_027.png",
+        "sha256": "1cab982bd7d7b6346d794e88c6f61025585b0261aa7f29d5331a731b7e41d42f",
+        "bytes": 2603
+      },
+      {
+        "path": "frames/feather-burst_028.png",
+        "sha256": "fe6bf78b73c6c726f3d7ffa5b5ed0f500d59075950715207d803449deae22105",
+        "bytes": 2636
+      },
+      {
+        "path": "frames/feather-burst_029.png",
+        "sha256": "ccab9022f4bd3657fbfaa249a69968908ee8766d21a663362f3a8e80b967d778",
+        "bytes": 2646
+      },
+      {
+        "path": "frames/feather-burst_030.png",
+        "sha256": "d6d41c334806f44fefda80f642456e91cbd566b56c234869d957e0880b1f2cbe",
+        "bytes": 2585
+      },
+      {
+        "path": "frames/feather-burst_031.png",
+        "sha256": "501b2b3dad60a7fddf4842b9f801b415b39a7167112f6bac6305f9a591306131",
+        "bytes": 2512
+      },
+      {
+        "path": "frames/feather-burst_032.png",
+        "sha256": "c8732dc282e6b0543ea42f74951a13e92b6962dfa43438f60165e4f4217ae888",
+        "bytes": 2497
+      },
+      {
+        "path": "frames/feather-burst_033.png",
+        "sha256": "1fe984f5f19f963662f9722ecbf5881c06d30918d3351dcec2e137e8e0ecd8f9",
+        "bytes": 2590
+      },
+      {
+        "path": "frames/feather-burst_034.png",
+        "sha256": "4eb2643a16f680967a2c421380cfa96dfdfcbe0826479536779f40a508ab01fc",
+        "bytes": 2690
+      },
+      {
+        "path": "frames/feather-burst_035.png",
+        "sha256": "a1609aebd11c06b6cf485ef55dbd4904019f39d9ddf491e6f5dcbc0d021ee3d4",
+        "bytes": 2597
+      },
+      {
+        "path": "frames/feather-burst_036.png",
+        "sha256": "25f8e22d11e2406c0c31b3d21e30949207c648abe62ae69e8b56ebeffd62ea24",
+        "bytes": 2580
+      },
+      {
+        "path": "frames/feather-burst_037.png",
+        "sha256": "097ab0bc794657dbc3d24bb0a3e19c8298f3e440bbd6b7ac5fbcde7e31352033",
+        "bytes": 2544
+      },
+      {
+        "path": "frames/feather-burst_038.png",
+        "sha256": "bf408b6c8632102d653d0731494ecce5c6f7aeb4d2331dc5aac6313f6660bc4c",
+        "bytes": 2525
+      },
+      {
+        "path": "frames/feather-burst_039.png",
+        "sha256": "5d603793b70876da6f54d2f2c8d0c03ee7bce8de72eba34a9e3851b41667df48",
+        "bytes": 2465
+      },
+      {
+        "path": "frames/feather-burst_040.png",
+        "sha256": "01b4f8fa8f27117c651e78f0b529f4882a95b20fd5405c7d8d26b4011db6811a",
+        "bytes": 2485
+      },
+      {
+        "path": "frames/feather-burst_041.png",
+        "sha256": "0b0a96c05e3538ec74147cd83d7b957c364c93c97c688f173c20314d3b028e13",
+        "bytes": 2471
+      },
+      {
+        "path": "frames/feather-burst_042.png",
+        "sha256": "11807cc99a5b85fe3bfba9e8f06c972cd6a6c338a8a9bc0d3aa388e9a2f1a95e",
+        "bytes": 2303
+      },
+      {
+        "path": "frames/feather-burst_043.png",
+        "sha256": "51da64d79980ed46844f8539523dd994ee2daa0ded25627a3f40cd1eb11c707b",
+        "bytes": 2407
+      },
+      {
+        "path": "frames/feather-burst_044.png",
+        "sha256": "e396e1a9fe993bdc702660015fd996c888361fe65480bb4bcb89da7bb215547d",
+        "bytes": 2437
+      },
+      {
+        "path": "frames/feather-burst_045.png",
+        "sha256": "680a9dc74c46befcbf8a9e113774310ebed3967301a73d6e5562e29609eef03f",
+        "bytes": 2422
+      },
+      {
+        "path": "frames/feather-burst_046.png",
+        "sha256": "dbddd36d3fcf773a93e2f0ea7ed179418b79cf2f6fc8141934cf94e2a81857b5",
+        "bytes": 2465
+      },
+      {
+        "path": "frames/feather-burst_047.png",
+        "sha256": "29f58c4750a94568bdc0954ca86c308ed977a62722acbc5b245fbedd7bc9d1eb",
+        "bytes": 2444
+      },
+      {
+        "path": "frames/feather-burst_048.png",
+        "sha256": "3c6c626ba50984ff17cb9ccd6f6133b1d86e8add076ac849e6bb83c32dc4000d",
+        "bytes": 2448
+      },
+      {
+        "path": "frames/feather-burst_049.png",
+        "sha256": "546f8f5d4aa63f7330f245bc6de2917471ab21afd5a4207caa680f648f734ec0",
+        "bytes": 2474
+      },
+      {
+        "path": "frames/feather-burst_050.png",
+        "sha256": "94c0c83cae30226c5b49d53ed54bcb2ea2ae73270c7caa41788cd06cf965f03f",
+        "bytes": 2349
+      },
+      {
+        "path": "frames/feather-burst_051.png",
+        "sha256": "6293968b160db9641f61daaaa94102e0044af0dee0024bff0584ccc37c263991",
+        "bytes": 2307
+      },
+      {
+        "path": "frames/feather-burst_052.png",
+        "sha256": "5593184d02414ff2b81f9c1807d6dc700109ee4b50c030adca718369e39f6275",
+        "bytes": 2247
+      },
+      {
+        "path": "frames/feather-burst_053.png",
+        "sha256": "1bbcf74c60e789fea40c8f36ace8e778d127c00959e47e4cd7baa820099d06b7",
+        "bytes": 2169
+      },
+      {
+        "path": "frames/feather-burst_054.png",
+        "sha256": "ff9413afedeaee7678d848b68157744f0125c83cc55bf6edf6c3b4d0dbfba956",
+        "bytes": 2133
+      },
+      {
+        "path": "frames/feather-burst_055.png",
+        "sha256": "1823cd69e2be33c46cf11fa7ca52bea4eecc29699e4e467980be36bdccc8bae4",
+        "bytes": 1906
+      },
+      {
+        "path": "frames/feather-burst_056.png",
+        "sha256": "5b6f1398a5662e4cba4ef80facf2593422e92142d1a10c4a70b75381cdead56e",
+        "bytes": 1962
+      },
+      {
+        "path": "frames/feather-burst_057.png",
+        "sha256": "177b02d09a46f0ba585902a7f124def82ce08b077a6e244c349bc773e678ab08",
+        "bytes": 1871
+      },
+      {
+        "path": "frames/feather-burst_058.png",
+        "sha256": "111f7daccc700d273fed4fda26afe7e945ed176c391be4868e3442668a64129c",
+        "bytes": 1858
+      },
+      {
+        "path": "frames/feather-burst_059.png",
+        "sha256": "ba87f0fd11d4f1bd483317fd3698c5badc4d268ed09601183264a972d1a28870",
+        "bytes": 1818
+      },
+      {
+        "path": "frames/feather-burst_060.png",
+        "sha256": "9fccd31ed6f2f3d879bd2830245d010e9d71f05d44b69e1c78b2fc3e50c03cef",
+        "bytes": 1734
+      },
+      {
+        "path": "frames/feather-burst_061.png",
+        "sha256": "0f528ed0dc66601e7e05f35e1c11d6a94664af060d235229203bbfb67d80af63",
+        "bytes": 1769
+      },
+      {
+        "path": "frames/feather-burst_062.png",
+        "sha256": "6d897a238e9e0bbca497dee37a00844f29510a758eb4b9c5b971d2477c76fe0a",
+        "bytes": 1684
+      },
+      {
+        "path": "frames/feather-burst_063.png",
+        "sha256": "0abc631124e7c245760892a684962630613cbf75f66eb119b84e2e2d953e658e",
+        "bytes": 1567
+      },
+      {
+        "path": "frames/feather-burst_064.png",
+        "sha256": "6767880ad2fc2ac09bd10206e74131ef464ebaae26c53ef8090ee9ced1a9d671",
+        "bytes": 1376
+      },
+      {
+        "path": "frames/feather-burst_065.png",
+        "sha256": "f27a044be5d45da9bce27e56d4a54a99e2325912052523e1e0218f7d6ea20e7c",
+        "bytes": 1210
+      },
+      {
+        "path": "frames/feather-burst_066.png",
+        "sha256": "3b14ea3007ca7d003078214d1953a76b4b35237b0c109eccb1f57e9a3a9476dd",
+        "bytes": 1111
+      },
+      {
+        "path": "frames/feather-burst_067.png",
+        "sha256": "450af003878bed0c4ae755d42230194ef5a32b8ede4af89e95c61ca8aaef3653",
+        "bytes": 1020
+      },
+      {
+        "path": "frames/feather-burst_068.png",
+        "sha256": "4dff2e9ec2e7427c1c97d783042be4def9953fb0c915bfecc4c2344daf40001f",
+        "bytes": 856
+      },
+      {
+        "path": "frames/feather-burst_069.png",
+        "sha256": "40683688e85921d4c42c2142be70e95235290a76f9de5dc099181b9b5e64585d",
+        "bytes": 777
+      },
+      {
+        "path": "frames/feather-burst_070.png",
+        "sha256": "98e91d077e070935c8ed202e7b64b025d541884cb67fc3efab40247cd633bc26",
+        "bytes": 683
+      },
+      {
+        "path": "frames/feather-burst_071.png",
+        "sha256": "b58e43a04add22fd60ee8c37eaf56d8d4bcb37c847e62b69d89ed11bed7f8c0c",
+        "bytes": 575
+      },
+      {
+        "path": "frames/feather-burst_072.png",
+        "sha256": "9b31930f9fc552ea0f45d5dc4de0c796fe3648d813a9437f404610e803dd7011",
+        "bytes": 528
+      },
+      {
+        "path": "frames/feather-burst_073.png",
+        "sha256": "22c8d866dde4cd14b9be2f1ac7fc914efebea31a3128e3528ea30a77a8828966",
+        "bytes": 408
+      },
+      {
+        "path": "frames/feather-burst_074.png",
+        "sha256": "267d98c7e1bd3b80d8f742a80d7cc70017d5f0b1f277616412deb73ac3a68c0a",
+        "bytes": 346
+      },
+      {
+        "path": "frames/feather-burst_075.png",
+        "sha256": "c7518f511691f9335fc74ba13a0a43087ba3eb6bacb7fa479d18bd70b973f526",
+        "bytes": 265
+      },
+      {
+        "path": "frames/feather-burst_076.png",
+        "sha256": "516387191a71c523daf7719027a892c56c83dd79b9dbaee777a47e5ee8c62c22",
+        "bytes": 246
+      },
+      {
+        "path": "frames/feather-burst_077.png",
+        "sha256": "87993f1eca5611d601721dcaea4cd0c8ee8fa2790770e99ef8b9b7282d6e13b1",
+        "bytes": 223
+      },
+      {
+        "path": "frames/feather-burst_078.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_079.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_080.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_081.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_082.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_083.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_084.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_085.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_086.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_087.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_088.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_089.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "frames/feather-burst_090.png",
+        "sha256": "975205b5c549583d3da6c7099e248739ac170d5dfee9ab7518c4941bd6c63bf1",
+        "bytes": 179
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "ec93e91e1e1a2824e09b08dc792c7d2baad7986140d5de2e970121fdb83c1c69",
+        "bytes": 119422
+      },
+      {
+        "path": "sheet.json",
+        "sha256": "4a670cfa0f1fb4018bad663cd983a599d7108f3ad040ba79d198429f3f627cf6",
+        "bytes": 35898
+      },
+      {
+        "path": "preview.gif",
+        "sha256": "0d360280d9dd1f170d599cc21d37f48d2e0c941dd48a3cde5c5f394f367ff986",
+        "bytes": 227379
+      },
+      {
+        "path": "CREDITS.txt",
+        "sha256": "42a1ceefd50e72ff0a3c189dec133dfd5d135b1515ac59b8cdc2b45ba0d3818d",
+        "bytes": 2292
+      }
+    ],
+    "tool": {
+      "name": "fx_pixelfx",
+      "version": "1.0.0"
+    }
+  }
+}

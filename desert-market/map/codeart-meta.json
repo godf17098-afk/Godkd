@@ -1,0 +1,351 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": true,
+  "disclosure": "code-drawn, no image model",
+  "generator": "layout_build",
+  "spec_sha256": "f39aa2efaaa5811cbe4649264bb781a7a0d2e1a95e150f62169686e5c8649333",
+  "renderer": {
+    "name": "layout_build",
+    "version": "1.0.0"
+  },
+  "palette": {
+    "colors": {
+      "material-clay": "#e8d3a8",
+      "material-plaza": "#dec89c",
+      "material-tile": "#d98d5c",
+      "material-shade": "#b69268",
+      "material-water": "#4f9fb8"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "map-bundle.json",
+      "sha256": "d4a881768df052117404614fd2060f064be076e159ef0e8a1a75000b11cca914",
+      "bytes": 26920
+    },
+    {
+      "path": "terrain-vertices.json",
+      "sha256": "7c6997379a3584a508f824aadd687d22f927a8eb71453e031e71cb91cb5f4131",
+      "bytes": 7941
+    },
+    {
+      "path": "props/canopy_a.png",
+      "sha256": "9114203103851a9a46c3b70cb57e57b0dd434d12f715af3fcdc0efaa5690b0bb",
+      "bytes": 664
+    },
+    {
+      "path": "props/canopy_b.png",
+      "sha256": "cb4f607b3cd47f363df205b25586691e94af9058b32b67bb0a630dcf5fe86ae5",
+      "bytes": 734
+    },
+    {
+      "path": "props/loft.png",
+      "sha256": "44cbec39735891a903ea4b974845dc4a3c6801fa132550d76db556e19453b4ac",
+      "bytes": 495
+    },
+    {
+      "path": "props/claim_post.png",
+      "sha256": "5a014c61410405042415936cb616ea4738f05fff98577315c570c291b537ea90",
+      "bytes": 248
+    },
+    {
+      "path": "props/jar.png",
+      "sha256": "5bfb0f2e598774635f30fa2d4dee961836ad13eadbacb432e917511d9a5cb09b",
+      "bytes": 188
+    },
+    {
+      "path": "props/basket.png",
+      "sha256": "420248d2b8f550766e4981191b0abd99f796ca72a3251d4f3af242317c370da8",
+      "bytes": 221
+    },
+    {
+      "path": "props/palm.png",
+      "sha256": "e0cf1ac6942db40edffb129cd02ed62d99d3342f3854ee90ce3a3516b042ca49",
+      "bytes": 475
+    },
+    {
+      "path": "props/rug.png",
+      "sha256": "92ea4630aa86054e312230465d208ed94e0f3b02b6df77e36e2d688d76d6a631",
+      "bytes": 246
+    },
+    {
+      "path": "props/merchant_blue.png",
+      "sha256": "ba19e505a466cd770da43304922865b103d3756f3313422f09526021631b7100",
+      "bytes": 373
+    },
+    {
+      "path": "props/merchant_red.png",
+      "sha256": "0f98aa253752fc36cf7959f9e3c4dc603b750fad9b8e1c6e4fcdf8b6ff72f061",
+      "bytes": 359
+    },
+    {
+      "path": "props/merchant_green.png",
+      "sha256": "3910fc3d12f37f90c82e2af201e01cf46151a518cee584013054570e49c20c8a",
+      "bytes": 358
+    },
+    {
+      "path": "props/boy_ladle.png",
+      "sha256": "592c7ca5a51f10eb6219c527d73925d7f2344aa71d8d7e2c99158079440f803e",
+      "bytes": 402
+    },
+    {
+      "path": "ground.png",
+      "sha256": "c4eb2726251db029085bc771796c3b6ada341cc021ada54f044b0bc4211cdb6e",
+      "bytes": 1626
+    },
+    {
+      "path": "preview.png",
+      "sha256": "949b984894fe5fdd46b57cc10bd0bfa1c422962ec59b6abdefcbcab9c3deb451",
+      "bytes": 8004
+    },
+    {
+      "path": "debug.png",
+      "sha256": "98507c74c657f975f898ef2fd7ce5ac3303d0a37ac5b0f7c4b9879720ca895f0",
+      "bytes": 37487
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "layout_build: vertex-grid painting and hygiene, corner-Wang tile lookup, seeded scatter; collision.rects re-rasterised on the 8 px raster of the blocking set; reachability with the vendored forge_nav (D4) on the bundle's full blocking set (D2: collision.solids and rects, object footprints, the placed tiles' collision), read back as every consumer reads it: footprint validity (r=5, ySquash=1) at 3 px grid nodes, 4-neighbour moves with segmentClear and the thin-gap rule, BFS from the first spawn, N14 targets",
+    "notProven": [
+      "How the map looks: open preview.png and debug.png (magenta = walkable but unreachable, dark = too tight for the actor).",
+      "collision.rects are the 8 px cells whose centre the exact blockers cover; an engine that collides with the rects alone gets that cell approximation of prop footprints (the proof covers the rects together with the exact shapes).",
+      "Reachability is proven for one actor size; larger actors, jumping, doors that open and moving objects are not simulated.",
+      "Tile seams: layout_build trusts the tileset manifest's seam proof."
+    ],
+    "checks": [
+      {
+        "id": "tiles_drawable",
+        "status": "skipped",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "tile_collision",
+        "status": "skipped",
+        "value": null,
+        "threshold": []
+      },
+      {
+        "id": "rect_union_equals_blocked",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "rects_disjoint",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "spawns_reachable",
+        "status": "pass",
+        "value": [],
+        "threshold": []
+      },
+      {
+        "id": "exits_reachable",
+        "status": "pass",
+        "value": [],
+        "threshold": []
+      },
+      {
+        "id": "arrivals_outside_triggers",
+        "status": "pass",
+        "value": [],
+        "threshold": []
+      },
+      {
+        "id": "interactions_reachable",
+        "status": "pass",
+        "value": [],
+        "threshold": []
+      },
+      {
+        "id": "enclosed_pockets",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "prop_variety",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.35
+      },
+      {
+        "id": "scatter_filled",
+        "status": "pass",
+        "value": [],
+        "threshold": []
+      },
+      {
+        "id": "hygiene_converged",
+        "status": "pass",
+        "value": 1,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../market-layout.json",
+        "sha256": "f39aa2efaaa5811cbe4649264bb781a7a0d2e1a95e150f62169686e5c8649333",
+        "bytes": 6182
+      },
+      {
+        "path": "../art/props/canopy_a.png",
+        "sha256": "9114203103851a9a46c3b70cb57e57b0dd434d12f715af3fcdc0efaa5690b0bb",
+        "bytes": 664
+      },
+      {
+        "path": "../art/props/canopy_b.png",
+        "sha256": "cb4f607b3cd47f363df205b25586691e94af9058b32b67bb0a630dcf5fe86ae5",
+        "bytes": 734
+      },
+      {
+        "path": "../art/props/loft.png",
+        "sha256": "44cbec39735891a903ea4b974845dc4a3c6801fa132550d76db556e19453b4ac",
+        "bytes": 495
+      },
+      {
+        "path": "../art/props/claim_post.png",
+        "sha256": "5a014c61410405042415936cb616ea4738f05fff98577315c570c291b537ea90",
+        "bytes": 248
+      },
+      {
+        "path": "../art/props/jar.png",
+        "sha256": "5bfb0f2e598774635f30fa2d4dee961836ad13eadbacb432e917511d9a5cb09b",
+        "bytes": 188
+      },
+      {
+        "path": "../art/props/basket.png",
+        "sha256": "420248d2b8f550766e4981191b0abd99f796ca72a3251d4f3af242317c370da8",
+        "bytes": 221
+      },
+      {
+        "path": "../art/props/palm.png",
+        "sha256": "e0cf1ac6942db40edffb129cd02ed62d99d3342f3854ee90ce3a3516b042ca49",
+        "bytes": 475
+      },
+      {
+        "path": "../art/props/rug.png",
+        "sha256": "92ea4630aa86054e312230465d208ed94e0f3b02b6df77e36e2d688d76d6a631",
+        "bytes": 246
+      },
+      {
+        "path": "../art/props/merchant_blue.png",
+        "sha256": "ba19e505a466cd770da43304922865b103d3756f3313422f09526021631b7100",
+        "bytes": 373
+      },
+      {
+        "path": "../art/props/merchant_red.png",
+        "sha256": "0f98aa253752fc36cf7959f9e3c4dc603b750fad9b8e1c6e4fcdf8b6ff72f061",
+        "bytes": 359
+      },
+      {
+        "path": "../art/props/merchant_green.png",
+        "sha256": "3910fc3d12f37f90c82e2af201e01cf46151a518cee584013054570e49c20c8a",
+        "bytes": 358
+      },
+      {
+        "path": "../art/props/boy_ladle.png",
+        "sha256": "592c7ca5a51f10eb6219c527d73925d7f2344aa71d8d7e2c99158079440f803e",
+        "bytes": 402
+      }
+    ],
+    "outputs": [
+      {
+        "path": "map-bundle.json",
+        "sha256": "d4a881768df052117404614fd2060f064be076e159ef0e8a1a75000b11cca914",
+        "bytes": 26920
+      },
+      {
+        "path": "terrain-vertices.json",
+        "sha256": "7c6997379a3584a508f824aadd687d22f927a8eb71453e031e71cb91cb5f4131",
+        "bytes": 7941
+      },
+      {
+        "path": "props/canopy_a.png",
+        "sha256": "9114203103851a9a46c3b70cb57e57b0dd434d12f715af3fcdc0efaa5690b0bb",
+        "bytes": 664
+      },
+      {
+        "path": "props/canopy_b.png",
+        "sha256": "cb4f607b3cd47f363df205b25586691e94af9058b32b67bb0a630dcf5fe86ae5",
+        "bytes": 734
+      },
+      {
+        "path": "props/loft.png",
+        "sha256": "44cbec39735891a903ea4b974845dc4a3c6801fa132550d76db556e19453b4ac",
+        "bytes": 495
+      },
+      {
+        "path": "props/claim_post.png",
+        "sha256": "5a014c61410405042415936cb616ea4738f05fff98577315c570c291b537ea90",
+        "bytes": 248
+      },
+      {
+        "path": "props/jar.png",
+        "sha256": "5bfb0f2e598774635f30fa2d4dee961836ad13eadbacb432e917511d9a5cb09b",
+        "bytes": 188
+      },
+      {
+        "path": "props/basket.png",
+        "sha256": "420248d2b8f550766e4981191b0abd99f796ca72a3251d4f3af242317c370da8",
+        "bytes": 221
+      },
+      {
+        "path": "props/palm.png",
+        "sha256": "e0cf1ac6942db40edffb129cd02ed62d99d3342f3854ee90ce3a3516b042ca49",
+        "bytes": 475
+      },
+      {
+        "path": "props/rug.png",
+        "sha256": "92ea4630aa86054e312230465d208ed94e0f3b02b6df77e36e2d688d76d6a631",
+        "bytes": 246
+      },
+      {
+        "path": "props/merchant_blue.png",
+        "sha256": "ba19e505a466cd770da43304922865b103d3756f3313422f09526021631b7100",
+        "bytes": 373
+      },
+      {
+        "path": "props/merchant_red.png",
+        "sha256": "0f98aa253752fc36cf7959f9e3c4dc603b750fad9b8e1c6e4fcdf8b6ff72f061",
+        "bytes": 359
+      },
+      {
+        "path": "props/merchant_green.png",
+        "sha256": "3910fc3d12f37f90c82e2af201e01cf46151a518cee584013054570e49c20c8a",
+        "bytes": 358
+      },
+      {
+        "path": "props/boy_ladle.png",
+        "sha256": "592c7ca5a51f10eb6219c527d73925d7f2344aa71d8d7e2c99158079440f803e",
+        "bytes": 402
+      },
+      {
+        "path": "ground.png",
+        "sha256": "c4eb2726251db029085bc771796c3b6ada341cc021ada54f044b0bc4211cdb6e",
+        "bytes": 1626
+      },
+      {
+        "path": "preview.png",
+        "sha256": "949b984894fe5fdd46b57cc10bd0bfa1c422962ec59b6abdefcbcab9c3deb451",
+        "bytes": 8004
+      },
+      {
+        "path": "debug.png",
+        "sha256": "98507c74c657f975f898ef2fd7ce5ac3303d0a37ac5b0f7c4b9879720ca895f0",
+        "bytes": 37487
+      }
+    ],
+    "tool": {
+      "name": "layout_build",
+      "version": "1.0.0"
+    }
+  }
+}
